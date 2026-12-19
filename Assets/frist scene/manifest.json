@@ -1,0 +1,384 @@
+{
+ "product": "Free Low Poly Taiwan Sampler – Scooter, Traffic Light, Gacha, Milk Tea, Sky Lantern & Cat",
+ "version": "1.0.0",
+ "format": "FBX",
+ "count_models": 13,
+ "total_tris": 11864,
+ "grid_m": 4.0,
+ "palette": {
+  "png": "palette/palette32_tone.png",
+  "json": "palette/palette32.json"
+ },
+ "front": "Blender -Y = glTF/Godot +Z",
+ "created_with_ai": true,
+ "price_usd": 0.0,
+ "assets": [
+  {
+   "id": "qilou_townhouse_d_01",
+   "name": "Arcade townhouse, 2 floors (shutter, back door) - Taiwan Street kit",
+   "group": "Street (from the Street kit)",
+   "tris": 2672,
+   "bbox_min": [
+    -2.33,
+    -2.87,
+    0.0
+   ],
+   "bbox_max": [
+    2.33,
+    7.5016,
+    9.0
+   ],
+   "materials": [
+    "Kobo_Emissive",
+    "Kobo_Glass",
+    "palette32"
+   ],
+   "moving_parts": [
+    "qilou_townhouse_d_01_back_door",
+    "qilou_townhouse_d_01_shutter"
+   ],
+   "markers": [
+    "Light_01",
+    "Light_02",
+    "Light_03"
+   ],
+   "file": "models/qilou_townhouse_d_01.fbx"
+  },
+  {
+   "id": "qilou_traffic_light_01",
+   "name": "Traffic light (red / yellow / green, countdown, walking green man, push button) - Taiwan Street kit",
+   "group": "Street (from the Street kit)",
+   "tris": 767,
+   "bbox_min": [
+    -4.6018,
+    -0.3,
+    -0.0008
+   ],
+   "bbox_max": [
+    0.16,
+    0.2,
+    6.2
+   ],
+   "materials": [
+    "Kobo_Emissive",
+    "palette32"
+   ],
+   "moving_parts": [
+    "qilou_traffic_light_01_lamp_red",
+    "qilou_traffic_light_01_lamp_yellow",
+    "qilou_traffic_light_01_lamp_green",
+    "qilou_traffic_light_01_countdown",
+    "qilou_traffic_light_01_ped_red",
+    "qilou_traffic_light_01_ped_green_a",
+    "qilou_traffic_light_01_ped_green_b",
+    "qilou_traffic_light_01_ped_button"
+   ],
+   "markers": [
+    "Light_Signal"
+   ],
+   "file": "models/qilou_traffic_light_01.fbx"
+  },
+  {
+   "id": "qilou_mailboxes_01",
+   "name": "Mailboxes green + red (slots flap) - Taiwan Street kit",
+   "group": "Street (from the Street kit)",
+   "tris": 802,
+   "bbox_min": [
+    -0.57,
+    -0.23,
+    -0.0008
+   ],
+   "bbox_max": [
+    0.57,
+    0.23,
+    1.36
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "qilou_mailboxes_01_slot_flap_1",
+    "qilou_mailboxes_01_slot_flap_2"
+   ],
+   "markers": [],
+   "file": "models/qilou_mailboxes_01.fbx"
+  },
+  {
+   "id": "qilou_gacha_machine_01",
+   "name": "Gacha machine (2 dials, chute flaps) - Taiwan Street kit",
+   "group": "Street (from the Street kit)",
+   "tris": 1520,
+   "bbox_min": [
+    -0.21,
+    -0.2225,
+    0.0
+   ],
+   "bbox_max": [
+    0.21,
+    0.2225,
+    1.37
+   ],
+   "materials": [
+    "Kobo_Glass",
+    "palette32"
+   ],
+   "moving_parts": [
+    "qilou_gacha_machine_01_gacha_1_dial",
+    "qilou_gacha_machine_01_gacha_1_flap",
+    "qilou_gacha_machine_01_gacha_2_dial",
+    "qilou_gacha_machine_01_gacha_2_flap"
+   ],
+   "markers": [],
+   "file": "models/qilou_gacha_machine_01.fbx"
+  },
+  {
+   "id": "qilou_tool_capsule_01",
+   "name": "Gacha capsule (top pops off) - Taiwan Street kit",
+   "group": "Street (from the Street kit)",
+   "tris": 116,
+   "bbox_min": [
+    -0.035,
+    -0.035,
+    0.0
+   ],
+   "bbox_max": [
+    0.035,
+    0.035,
+    0.07
+   ],
+   "materials": [
+    "Kobo_Glass",
+    "palette32"
+   ],
+   "moving_parts": [
+    "qilou_tool_capsule_01_top"
+   ],
+   "markers": [
+    "grip"
+   ],
+   "file": "models/qilou_tool_capsule_01.fbx"
+  },
+  {
+   "id": "yeshi_scooter_a_01",
+   "name": "Scooter (rideable in the sample: lights, indicators, horn; seat lifts) - Taiwan Night Market kit",
+   "group": "Ride and sit (from the Night Market kit)",
+   "tris": 2752,
+   "bbox_min": [
+    -0.3616,
+    -0.9678,
+    0.0
+   ],
+   "bbox_max": [
+    0.3616,
+    0.955,
+    1.24
+   ],
+   "materials": [
+    "Kobo_Emissive",
+    "palette32"
+   ],
+   "moving_parts": [
+    "yeshi_scooter_a_01_seat",
+    "yeshi_scooter_a_01_tail_lamp",
+    "yeshi_scooter_a_01_indicator_RL",
+    "yeshi_scooter_a_01_indicator_RR",
+    "yeshi_scooter_a_01_indicator_FL",
+    "yeshi_scooter_a_01_indicator_FR",
+    "yeshi_scooter_a_01_stand",
+    "yeshi_scooter_a_01_steer",
+    "yeshi_scooter_a_01_headlight",
+    "yeshi_scooter_a_01_wheel_front",
+    "yeshi_scooter_a_01_wheel_rear"
+   ],
+   "markers": [
+    "foot_L",
+    "foot_R",
+    "exhaust",
+    "lamp_rear",
+    "seat_rider",
+    "grip_L",
+    "grip_R",
+    "steer_top",
+    "mount_L",
+    "foot_down_L",
+    "lamp_front",
+    "hook_bag",
+    "helmet_mirror",
+    "helmet_box"
+   ],
+   "file": "models/yeshi_scooter_a_01.fbx"
+  },
+  {
+   "id": "yeshi_stool_red_01",
+   "name": "Red plastic stool (sit) - Taiwan Night Market kit",
+   "group": "Ride and sit (from the Night Market kit)",
+   "tris": 266,
+   "bbox_min": [
+    -0.15,
+    -0.15,
+    0.0
+   ],
+   "bbox_max": [
+    0.15,
+    0.15,
+    0.42
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [
+    "Sit_01"
+   ],
+   "file": "models/yeshi_stool_red_01.fbx"
+  },
+  {
+   "id": "yeshi_food_xiaolongbao_01",
+   "name": "Xiaolongbao in a bamboo steamer - Taiwan Night Market kit",
+   "group": "Things to hold and use (Old Street, Temple, Shops kits)",
+   "tris": 1034,
+   "bbox_min": [
+    -0.114,
+    -0.1111,
+    0.0
+   ],
+   "bbox_max": [
+    0.114,
+    0.1111,
+    0.056
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [
+    "grip"
+   ],
+   "file": "models/yeshi_food_xiaolongbao_01.fbx"
+  },
+  {
+   "id": "dian_tool_milk_tea_01",
+   "name": "Pearl milk tea (carry it, sip through the straw) - Taiwan Shops kit",
+   "group": "Things to hold and use (Old Street, Temple, Shops kits)",
+   "tris": 176,
+   "bbox_min": [
+    -0.0445,
+    -0.0423,
+    0.0
+   ],
+   "bbox_max": [
+    0.0445,
+    0.0423,
+    0.2105
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [
+    "grip"
+   ],
+   "file": "models/dian_tool_milk_tea_01.fbx"
+  },
+  {
+   "id": "laojie_tool_sky_lantern_01",
+   "name": "Sky lantern (light it, let it go - it rises) - Taiwan Old Street kit",
+   "group": "Things to hold and use (Old Street, Temple, Shops kits)",
+   "tris": 1093,
+   "bbox_min": [
+    -0.198,
+    -0.198,
+    0.0
+   ],
+   "bbox_max": [
+    0.198,
+    0.198,
+    0.905
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [
+    "grip",
+    "grip_2",
+    "flame"
+   ],
+   "file": "models/laojie_tool_sky_lantern_01.fbx"
+  },
+  {
+   "id": "laojie_cat_sleep_01",
+   "name": "Sleeping cat (tail flicks, pet it) - Taiwan Old Street kit",
+   "group": "Things to hold and use (Old Street, Temple, Shops kits)",
+   "tris": 238,
+   "bbox_min": [
+    -0.1276,
+    -0.2052,
+    0.0
+   ],
+   "bbox_max": [
+    0.1276,
+    0.2052,
+    0.2003
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "laojie_cat_sleep_01_tail"
+   ],
+   "markers": [],
+   "file": "models/laojie_cat_sleep_01.fbx"
+  },
+  {
+   "id": "miao_tool_moon_block_01",
+   "name": "Moon block (throw two: yes / ask again / no) - Taiwan Temple kit",
+   "group": "Things to hold and use (Old Street, Temple, Shops kits)",
+   "tris": 282,
+   "bbox_min": [
+    -0.073,
+    -0.0736,
+    -0.0168
+   ],
+   "bbox_max": [
+    0.0054,
+    0.0736,
+    0.0372
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [
+    "grip"
+   ],
+   "file": "models/miao_tool_moon_block_01.fbx"
+  },
+  {
+   "id": "miao_tool_incense_01",
+   "name": "Incense sticks (smoke marker; bow three times) - Taiwan Temple kit",
+   "group": "Things to hold and use (Old Street, Temple, Shops kits)",
+   "tris": 146,
+   "bbox_min": [
+    -0.024,
+    -0.0048,
+    -0.0001
+   ],
+   "bbox_max": [
+    0.024,
+    0.0048,
+    0.3801
+   ],
+   "materials": [
+    "Kobo_Emissive",
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [
+    "grip",
+    "Smoke_01"
+   ],
+   "file": "models/miao_tool_incense_01.fbx"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Sizes (W x D x H in cm, Blender X x Y x Z) and triangle counts
+
+qilou_townhouse_d_01                           466 x    1037 x    900     2672 tris   Arcade townhouse, 2 floors (shutter, back door) - Taiwan Street kit
+qilou_traffic_light_01                         476 x      50 x    620      767 tris   Traffic light (red / yellow / green, countdown, walking green man, push button) - Taiwan Street kit
+qilou_mailboxes_01                             114 x      46 x    136      802 tris   Mailboxes green + red (slots flap) - Taiwan Street kit
+qilou_gacha_machine_01                          42 x      44 x    137     1520 tris   Gacha machine (2 dials, chute flaps) - Taiwan Street kit
+qilou_tool_capsule_01                            7 x       7 x      7      116 tris   Gacha capsule (top pops off) - Taiwan Street kit
+yeshi_scooter_a_01                              72 x     192 x    124     2752 tris   Scooter (rideable in the sample: lights, indicators, horn; seat lifts) - Taiwan Night Market kit
+yeshi_stool_red_01                              30 x      30 x     42      266 tris   Red plastic stool (sit) - Taiwan Night Market kit
+yeshi_food_xiaolongbao_01                       23 x      22 x      6     1034 tris   Xiaolongbao in a bamboo steamer - Taiwan Night Market kit
+dian_tool_milk_tea_01                            9 x       8 x     21      176 tris   Pearl milk tea (carry it, sip through the straw) - Taiwan Shops kit
+laojie_tool_sky_lantern_01                      40 x      40 x     90     1093 tris   Sky lantern (light it, let it go - it rises) - Taiwan Old Street kit
+laojie_cat_sleep_01                             26 x      41 x     20      238 tris   Sleeping cat (tail flicks, pet it) - Taiwan Old Street kit
+miao_tool_moon_block_01                          8 x      15 x      5      282 tris   Moon block (throw two: yes / ask again / no) - Taiwan Temple kit
+miao_tool_incense_01                             5 x       1 x     38      146 tris   Incense sticks (smoke marker; bow three times) - Taiwan Temple kit

@@ -1,0 +1,85 @@
+Moving parts (positions in metres, model space). Blender axes: X right, Y back, Z up; glTF / Godot: X right, Y up, Z front.
+Each moving part is a child object whose ORIGIN is the pivot. Markers are empties.
+
+qilou_townhouse_d_01  (Arcade townhouse, 2 floors (shutter, back door) - Taiwan Street kit)
+  part   qilou_townhouse_d_01_back_door: pivot Blender [1.7, 7.39, 0.15] / glTF [1.7, 0.15, -7.39] - swing about Z by +95 deg (kitchen / alley door)
+  part   qilou_townhouse_d_01_shutter: pivot Blender [0.0, 0.02, 2.65] / glTF [0.0, 2.65, -0.02] - slide along Z by -2.50 to close the shop (rattle sound); parked position shows 0.3 m below the housing
+  marker Light_01: Blender [0.0, -1.25, 3.05]
+  marker Light_02: Blender [0.0, 2.25, 3.05]
+  marker Light_03: Blender [0.0, 5.1, 3.05]
+
+qilou_traffic_light_01  (Traffic light (red / yellow / green, countdown, walking green man, push button) - Taiwan Street kit)
+  part   qilou_traffic_light_01_lamp_red: pivot Blender [-4.3, -0.12, 5.78] / glTF [-4.3, 5.78, 0.12] - emission on / off (red phase)
+  part   qilou_traffic_light_01_lamp_yellow: pivot Blender [-3.83, -0.12, 5.78] / glTF [-3.83, 5.78, 0.12] - emission on / off (yellow phase)
+  part   qilou_traffic_light_01_lamp_green: pivot Blender [-3.36, -0.12, 5.78] / glTF [-3.36, 5.78, 0.12] - emission on / off (green phase)
+  part   qilou_traffic_light_01_countdown: pivot Blender [-2.89, -0.13, 5.78] / glTF [-2.89, 5.78, 0.13] - swap digits each second (or hide)
+  part   qilou_traffic_light_01_ped_red: pivot Blender [-0.345, 0.0, 3.3] / glTF [-0.345, 3.3, -0.0] - emission on while traffic flows
+  part   qilou_traffic_light_01_ped_green_a: pivot Blender [-0.345, 0.0, 2.85] / glTF [-0.345, 2.85, -0.0] - walking man frame A: show / hide alternately with frame B (faster in the last 10 s)
+  part   qilou_traffic_light_01_ped_green_b: pivot Blender [-0.345, 0.0, 2.85] / glTF [-0.345, 2.85, -0.0] - walking man frame B (hidden by default)
+  part   qilou_traffic_light_01_ped_button: pivot Blender [-0.2, 0.0, 1.25] / glTF [-0.2, 1.25, -0.0] - press: slide along X by +0.012 and back (requests the green man)
+  marker Light_Signal: Blender [-3.6, -0.5, 5.78]
+
+qilou_mailboxes_01  (Mailboxes green + red (slots flap) - Taiwan Street kit)
+  part   qilou_mailboxes_01_slot_flap_1: pivot Blender [0.31, -0.204, 1.205] / glTF [0.31, 1.205, 0.204] - swing about X by +50 deg (post a letter)
+  part   qilou_mailboxes_01_slot_flap_2: pivot Blender [-0.31, -0.204, 1.205] / glTF [-0.31, 1.205, 0.204] - swing about X by +50 deg (post a letter)
+
+qilou_gacha_machine_01  (Gacha machine (2 dials, chute flaps) - Taiwan Street kit)
+  part   qilou_gacha_machine_01_gacha_1_dial: pivot Blender [0.06, -0.1975, 0.27] / glTF [0.06, 0.27, 0.1975] - turn 360 deg about Y (clack clack), then drop a capsule into the chute
+  part   qilou_gacha_machine_01_gacha_1_flap: pivot Blender [-0.105, -0.1775, 0.24] / glTF [-0.105, 0.24, 0.1775] - swing about X by -60 deg (take the capsule)
+  part   qilou_gacha_machine_01_gacha_2_dial: pivot Blender [0.06, -0.1975, 0.9] / glTF [0.06, 0.9, 0.1975] - turn 360 deg about Y (clack clack), then drop a capsule into the chute
+  part   qilou_gacha_machine_01_gacha_2_flap: pivot Blender [-0.105, -0.1775, 0.87] / glTF [-0.105, 0.87, 0.1775] - swing about X by -60 deg (take the capsule)
+
+qilou_tool_capsule_01  (Gacha capsule (top pops off) - Taiwan Street kit)
+  part   qilou_tool_capsule_01_top: pivot Blender [0.0, 0.0, 0.035] / glTF [0.0, 0.035, -0.0] - lift along Z by +0.04 and tilt (pop!)
+  marker grip: Blender [0.0, 0.0, 0.035]
+
+yeshi_scooter_a_01  (Scooter (rideable in the sample: lights, indicators, horn; seat lifts) - Taiwan Night Market kit)
+  part   yeshi_scooter_a_01_seat: pivot Blender [0.0, 0.18, 0.73] / glTF [0.0, 0.73, -0.18] - lifts on its front hinge (rotate about X ~1.2 rad): helmet box under it
+  part   yeshi_scooter_a_01_tail_lamp: pivot Blender [0.0, 0.95, 0.55] / glTF [0.0, 0.55, -0.95] - lamp: red, on at night / brighter braking
+  part   yeshi_scooter_a_01_indicator_RL: pivot Blender [0.13, 0.93, 0.6] / glTF [0.13, 0.6, -0.93] - indicator (blinks)
+  part   yeshi_scooter_a_01_indicator_RR: pivot Blender [-0.13, 0.93, 0.6] / glTF [-0.13, 0.6, -0.93] - indicator (blinks)
+  part   yeshi_scooter_a_01_indicator_FL: pivot Blender [0.17, -0.48, 0.86] / glTF [0.17, 0.86, 0.48] - indicator (blinks)
+  part   yeshi_scooter_a_01_indicator_FR: pivot Blender [-0.17, -0.48, 0.86] / glTF [-0.17, 0.86, 0.48] - indicator (blinks)
+  part   yeshi_scooter_a_01_stand: pivot Blender [0.1, 0.2, 0.22] / glTF [0.1, 0.22, -0.2] - side stand: swings up when ridden
+  part   yeshi_scooter_a_01_steer: pivot Blender [-0.0, -0.52, 0.66] / glTF [-0.0, 0.66, 0.52] - turn about the head-tube axis (steer_top marker - pivot)
+  part   yeshi_scooter_a_01_headlight: pivot Blender [-0.0, -0.52, 0.66] / glTF [-0.0, 0.66, 0.52] - lamp lens, on with the engine
+  part   yeshi_scooter_a_01_wheel_front: pivot Blender [-0.0, -0.66, 0.255] / glTF [-0.0, 0.255, 0.66] - spin about X
+  part   yeshi_scooter_a_01_wheel_rear: pivot Blender [0.0, 0.62, 0.255] / glTF [0.0, 0.255, -0.62] - spin about X
+  marker foot_L: Blender [0.12, -0.1, 0.37]
+  marker foot_R: Blender [-0.12, -0.1, 0.37]
+  marker exhaust: Blender [-0.16, 0.85, 0.32]
+  marker lamp_rear: Blender [0.0, 0.97, 0.55]
+  marker seat_rider: Blender [0.0, 0.3, 0.83]
+  marker grip_L: Blender [0.32, -0.41, 1.02]
+  marker grip_R: Blender [-0.32, -0.41, 1.02]
+  marker steer_top: Blender [-0.0, -0.442, 0.9497]
+  marker mount_L: Blender [0.55, 0.1, 0.0]
+  marker foot_down_L: Blender [0.32, -0.02, 0.0]
+  marker lamp_front: Blender [-0.0, -0.59, 0.97]
+  marker hook_bag: Blender [-0.0, -0.26, 0.735]
+  marker helmet_mirror: Blender [0.23, -0.47, 1.12]
+  marker helmet_box: Blender [0.0, 0.4, 0.62]
+
+yeshi_stool_red_01  (Red plastic stool (sit) - Taiwan Night Market kit)
+  marker Sit_01: Blender [0.0, 0.0, 0.42]
+
+yeshi_food_xiaolongbao_01  (Xiaolongbao in a bamboo steamer - Taiwan Night Market kit)
+  marker grip: Blender [0.0, 0.0, 0.05]
+
+dian_tool_milk_tea_01  (Pearl milk tea (carry it, sip through the straw) - Taiwan Shops kit)
+  marker grip: Blender [-0.04, 0.0, 0.07]
+
+laojie_tool_sky_lantern_01  (Sky lantern (light it, let it go - it rises) - Taiwan Old Street kit)
+  marker grip: Blender [0.0, 0.17, 0.02]
+  marker grip_2: Blender [-0.0, -0.17, 0.02]
+  marker flame: Blender [0.0, 0.0, 0.05]
+
+laojie_cat_sleep_01  (Sleeping cat (tail flicks, pet it) - Taiwan Old Street kit)
+  part   laojie_cat_sleep_01_tail: pivot Blender [-0.0324, 0.1902, 0.03] / glTF [-0.0324, 0.03, -0.1902] - sway about Z by 15-30 deg (random flicks, long pauses)
+
+miao_tool_moon_block_01  (Moon block (throw two: yes / ask again / no) - Taiwan Temple kit)
+  marker grip: Blender [0.03, -0.0, 0.012]
+
+miao_tool_incense_01  (Incense sticks (smoke marker; bow three times) - Taiwan Temple kit)
+  marker grip: Blender [0.0, 0.0, 0.06]
+  marker Smoke_01: Blender [0.0, 0.0, 0.39]

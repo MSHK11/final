@@ -1,0 +1,11 @@
+LOD list – lighter far-away versions (triangles)
+
+model                                         LOD0    LOD1    LOD2
+----------------------------------------------------------------------
+laojie_tool_sky_lantern_01                     1091     498     336
+qilou_gacha_machine_01                         1518     543       -
+qilou_townhouse_d_01                           2672    1246       -
+yeshi_food_xiaolongbao_01                      1032     749       -
+yeshi_scooter_a_01                             2750    1866    1182
+
+Models not listed are already light and have no LOD.

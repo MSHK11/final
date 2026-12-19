@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56bb1d0c459a7684dae35243b6e8db2d, type: 3}
+  m_Name: Request_1
+  m_EditorClassIdentifier: 
+  requestDialogue: "\u62DC\u8A17\u6551\u6551\u6211\uFF01\u6211\u7684\u5DE5\u4F5C\u5FEB\u8981\u505A\u4E0D\u5B8C\u4E86\uFF0C\u8001\u95C6\u53C8\u4E00\u76F4\u760B\u72C2\u7D66\u6211\u52A0\u65B0\u5DE5\u4F5C\uFF0C\u8AAA\u8981\u662F\u505A\u4E0D\u5B8C\u5C31\u958B\u9664\u6211...\u4F46\u6211\u597D\u60F3\u7761\u89BA\uFF0C\u62DC\u8A17\u6551\u6551\u6211\u7684\u5DE5\u4F5C\u5427\uFF01"
+  requiredKeyword: sleep
