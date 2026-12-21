@@ -3,7 +3,17 @@ guid: e5e07cfdeed7c824696c9f333f3a86de
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PBR_Oak
+    second: {fileID: 2100000, guid: 84e568ca56aca6e43979ec6f56df6b8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RAL_9005.003
+    second: {fileID: 2100000, guid: ebc91ee212d608441aee2bc769483940, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

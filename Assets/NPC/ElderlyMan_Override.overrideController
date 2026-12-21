@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ElderlyMan_Override
+  m_Controller: {fileID: 9100000, guid: b17ad325a715e4643865bb25734c6f38, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 22abe0a7084b43847a63a325d81bff41, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 93ad8541b47744a429aa462f0613f359, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 8005aa8fe3de28841b28c3ab5b9c8f73, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: f36f6329320b8834ca953a318e3baa51, type: 3}

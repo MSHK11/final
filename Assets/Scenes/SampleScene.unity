@@ -164,7 +164,7 @@ GameObject:
   - component: {fileID: 18331945}
   m_Layer: 0
   m_Name: OrdinaryBook19 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -450,7 +450,7 @@ GameObject:
   - component: {fileID: 19385555}
   m_Layer: 0
   m_Name: OrdinaryBook46 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -819,7 +819,7 @@ GameObject:
   - component: {fileID: 27490467}
   m_Layer: 0
   m_Name: OrdinaryBook35 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1105,7 +1105,7 @@ GameObject:
   - component: {fileID: 27761187}
   m_Layer: 0
   m_Name: OrdinaryBook5 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1522,7 +1522,7 @@ GameObject:
   - component: {fileID: 28698324}
   m_Layer: 0
   m_Name: OrdinaryBook6 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1808,7 +1808,7 @@ GameObject:
   - component: {fileID: 29358009}
   m_Layer: 0
   m_Name: OrdinaryBook28 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2094,7 +2094,7 @@ GameObject:
   - component: {fileID: 31693315}
   m_Layer: 0
   m_Name: OrdinaryBook37 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2432,7 +2432,7 @@ GameObject:
   - component: {fileID: 37941191}
   m_Layer: 0
   m_Name: OrdinaryBook23 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2718,7 +2718,7 @@ GameObject:
   - component: {fileID: 49272984}
   m_Layer: 0
   m_Name: OrdinaryBook21 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3004,7 +3004,7 @@ GameObject:
   - component: {fileID: 64495760}
   m_Layer: 0
   m_Name: OrdinaryBook18 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3373,7 +3373,7 @@ GameObject:
   - component: {fileID: 85791429}
   m_Layer: 0
   m_Name: OrdinaryBook15 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3657,7 +3657,7 @@ GameObject:
   - component: {fileID: 92160871}
   m_Layer: 0
   m_Name: Book_28
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3870,7 +3870,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 5b4fae0cc5e5cdf40b91d788ac8941c3, type: 2}
+  bookData: {fileID: 11400000, guid: 5b4fae0cc5e5cdf40b91d788ac8941c3, type: 2}
 --- !u!1 &101568852
 GameObject:
   m_ObjectHideFlags: 0
@@ -3887,7 +3887,7 @@ GameObject:
   - component: {fileID: 101568858}
   m_Layer: 0
   m_Name: OrdinaryBook13 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4174,7 +4174,7 @@ GameObject:
   - component: {fileID: 115077698}
   m_Layer: 0
   m_Name: Book_36
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4456,7 +4456,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: d767f54053c36dd489da9771d0132967, type: 2}
+  bookData: {fileID: 11400000, guid: d767f54053c36dd489da9771d0132967, type: 2}
 --- !u!1 &116181346
 GameObject:
   m_ObjectHideFlags: 0
@@ -4474,7 +4474,7 @@ GameObject:
   - component: {fileID: 116181353}
   m_Layer: 0
   m_Name: Book_34
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4756,7 +4756,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 727169c8d043e1149bb8b4df16da3559, type: 2}
+  bookData: {fileID: 11400000, guid: 727169c8d043e1149bb8b4df16da3559, type: 2}
 --- !u!1 &120507673
 GameObject:
   m_ObjectHideFlags: 0
@@ -4773,7 +4773,7 @@ GameObject:
   - component: {fileID: 120507679}
   m_Layer: 0
   m_Name: OrdinaryBook3 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5085,7 +5085,7 @@ GameObject:
   - component: {fileID: 139562327}
   m_Layer: 0
   m_Name: OrdinaryBook5 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5371,7 +5371,7 @@ GameObject:
   - component: {fileID: 140888846}
   m_Layer: 0
   m_Name: OrdinaryBook6 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5657,7 +5657,7 @@ GameObject:
   - component: {fileID: 141703787}
   m_Layer: 0
   m_Name: OrdinaryBook45 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5943,7 +5943,7 @@ GameObject:
   - component: {fileID: 142790009}
   m_Layer: 0
   m_Name: OrdinaryBook51 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6334,7 +6334,7 @@ GameObject:
   - component: {fileID: 152897070}
   m_Layer: 0
   m_Name: OrdinaryBook51 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6620,7 +6620,7 @@ GameObject:
   - component: {fileID: 153564259}
   m_Layer: 0
   m_Name: OrdinaryBook27 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6890,6 +6890,32 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &155477917 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+  m_PrefabInstance: {fileID: 924273549}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &155477921
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 155477917}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.03, y: 0.014932135, z: 0.0078802295}
+  m_Center: {x: 0, y: -0, z: 0.0039401148}
 --- !u!1 &165486805
 GameObject:
   m_ObjectHideFlags: 0
@@ -6906,7 +6932,7 @@ GameObject:
   - component: {fileID: 165486811}
   m_Layer: 0
   m_Name: OrdinaryBook25 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7192,7 +7218,7 @@ GameObject:
   - component: {fileID: 167527845}
   m_Layer: 0
   m_Name: OrdinaryBook9 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7530,7 +7556,7 @@ GameObject:
   - component: {fileID: 174792128}
   m_Layer: 0
   m_Name: OrdinaryBook26 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7816,7 +7842,7 @@ GameObject:
   - component: {fileID: 178214910}
   m_Layer: 0
   m_Name: OrdinaryBook49 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8102,7 +8128,7 @@ GameObject:
   - component: {fileID: 178236639}
   m_Layer: 0
   m_Name: OrdinaryBook57 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8388,7 +8414,7 @@ GameObject:
   - component: {fileID: 178983584}
   m_Layer: 0
   m_Name: OrdinaryBook32 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8674,7 +8700,7 @@ GameObject:
   - component: {fileID: 184181227}
   m_Layer: 0
   m_Name: roadside_picnic_novel_fbx (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8960,7 +8986,7 @@ GameObject:
   - component: {fileID: 185687102}
   m_Layer: 0
   m_Name: OrdinaryBook60 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9246,7 +9272,7 @@ GameObject:
   - component: {fileID: 188463020}
   m_Layer: 0
   m_Name: OrdinaryBook48 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9616,7 +9642,7 @@ GameObject:
   - component: {fileID: 194086133}
   m_Layer: 0
   m_Name: Book_12
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9898,7 +9924,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: cbe2b655508ef8a4780df972f7a80b4e, type: 2}
+  bookData: {fileID: 11400000, guid: cbe2b655508ef8a4780df972f7a80b4e, type: 2}
 --- !u!1 &196389951
 GameObject:
   m_ObjectHideFlags: 0
@@ -9915,7 +9941,7 @@ GameObject:
   - component: {fileID: 196389957}
   m_Layer: 0
   m_Name: OrdinaryBook49 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10201,7 +10227,7 @@ GameObject:
   - component: {fileID: 196816648}
   m_Layer: 0
   m_Name: OrdinaryBook8 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10487,7 +10513,7 @@ GameObject:
   - component: {fileID: 199234867}
   m_Layer: 0
   m_Name: OrdinaryBook33 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10773,7 +10799,7 @@ GameObject:
   - component: {fileID: 203891943}
   m_Layer: 0
   m_Name: OrdinaryBook62 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11059,7 +11085,7 @@ GameObject:
   - component: {fileID: 206035278}
   m_Layer: 0
   m_Name: OrdinaryBook45 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11428,7 +11454,7 @@ GameObject:
   - component: {fileID: 210439649}
   m_Layer: 0
   m_Name: OrdinaryBook7 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11740,7 +11766,7 @@ GameObject:
   - component: {fileID: 216913174}
   m_Layer: 0
   m_Name: OrdinaryBook36 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -12026,7 +12052,7 @@ GameObject:
   - component: {fileID: 219839473}
   m_Layer: 0
   m_Name: OrdinaryBook49 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -12312,7 +12338,7 @@ GameObject:
   - component: {fileID: 224175258}
   m_Layer: 0
   m_Name: OrdinaryBook13 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -12598,7 +12624,7 @@ GameObject:
   - component: {fileID: 224188482}
   m_Layer: 0
   m_Name: OrdinaryBook35 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -12868,6 +12894,140 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &225013905
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 225013906}
+  - component: {fileID: 225013908}
+  - component: {fileID: 225013907}
+  m_Layer: 5
+  m_Name: CenterNoticeText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &225013906
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 225013905}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1651066527}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &225013907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 225013905}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: New Text
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 60
+  m_fontSizeBase: 60
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -812.1747, y: -533.6508, z: -811.2943, w: -535.5458}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &225013908
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 225013905}
+  m_CullTransparentMesh: 1
 --- !u!1 &226168372
 GameObject:
   m_ObjectHideFlags: 0
@@ -12884,7 +13044,7 @@ GameObject:
   - component: {fileID: 226168378}
   m_Layer: 0
   m_Name: OrdinaryBook38 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13275,7 +13435,7 @@ GameObject:
   - component: {fileID: 243577517}
   m_Layer: 0
   m_Name: OrdinaryBook10 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13562,7 +13722,7 @@ GameObject:
   - component: {fileID: 244999067}
   m_Layer: 0
   m_Name: Book_9
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -13844,7 +14004,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: a0f552f27e45e8d4db4de40ac9f603db, type: 2}
+  bookData: {fileID: 11400000, guid: a0f552f27e45e8d4db4de40ac9f603db, type: 2}
 --- !u!1 &248098964
 GameObject:
   m_ObjectHideFlags: 0
@@ -13861,7 +14021,7 @@ GameObject:
   - component: {fileID: 248098970}
   m_Layer: 0
   m_Name: OrdinaryBook51 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -14147,7 +14307,7 @@ GameObject:
   - component: {fileID: 248454327}
   m_Layer: 0
   m_Name: OrdinaryBook19 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -14434,7 +14594,7 @@ GameObject:
   - component: {fileID: 255129798}
   m_Layer: 0
   m_Name: Book_13
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -14716,7 +14876,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 0cf54203a75ae8544881fd6c2b9074d1, type: 2}
+  bookData: {fileID: 11400000, guid: 0cf54203a75ae8544881fd6c2b9074d1, type: 2}
 --- !u!1 &260348053
 GameObject:
   m_ObjectHideFlags: 0
@@ -14733,7 +14893,7 @@ GameObject:
   - component: {fileID: 260348059}
   m_Layer: 0
   m_Name: OrdinaryBook47 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15019,7 +15179,7 @@ GameObject:
   - component: {fileID: 260485477}
   m_Layer: 0
   m_Name: OrdinaryBook61 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15289,6 +15449,11 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!4 &260736187 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1767192434, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  m_PrefabInstance: {fileID: 1234316799}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &268532142
 GameObject:
   m_ObjectHideFlags: 0
@@ -15305,7 +15470,7 @@ GameObject:
   - component: {fileID: 268532148}
   m_Layer: 0
   m_Name: OrdinaryBook38 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15694,7 +15859,7 @@ GameObject:
   - component: {fileID: 276639714}
   m_Layer: 0
   m_Name: Book_24
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -15907,7 +16072,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: bb178da0dcb705f4d90a35ca595fb647, type: 2}
+  bookData: {fileID: 11400000, guid: bb178da0dcb705f4d90a35ca595fb647, type: 2}
 --- !u!1 &287437899
 GameObject:
   m_ObjectHideFlags: 0
@@ -16033,7 +16198,7 @@ GameObject:
   - component: {fileID: 293091294}
   m_Layer: 0
   m_Name: OrdinaryBook7 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16319,7 +16484,7 @@ GameObject:
   - component: {fileID: 306617112}
   m_Layer: 0
   m_Name: OrdinaryBook4 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16631,7 +16796,7 @@ GameObject:
   - component: {fileID: 320431297}
   m_Layer: 0
   m_Name: OrdinaryBook41 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -16917,7 +17082,7 @@ GameObject:
   - component: {fileID: 331325682}
   m_Layer: 0
   m_Name: OrdinaryBook20 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17200,7 +17365,7 @@ GameObject:
   - component: {fileID: 331530477}
   m_Layer: 0
   m_Name: Old_Book_wldocam_High (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17416,7 +17581,7 @@ GameObject:
   - component: {fileID: 331728094}
   m_Layer: 0
   m_Name: OrdinaryBook3 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -17811,7 +17976,7 @@ GameObject:
   - component: {fileID: 336459703}
   m_Layer: 0
   m_Name: OrdinaryBook24 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -18097,7 +18262,7 @@ GameObject:
   - component: {fileID: 342032029}
   m_Layer: 0
   m_Name: OrdinaryBook33 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -18383,7 +18548,7 @@ GameObject:
   - component: {fileID: 343601580}
   m_Layer: 0
   m_Name: OrdinaryBook52 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -18669,7 +18834,7 @@ GameObject:
   - component: {fileID: 349625747}
   m_Layer: 0
   m_Name: OrdinaryBook38 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -18955,7 +19120,7 @@ GameObject:
   - component: {fileID: 349687792}
   m_Layer: 0
   m_Name: OrdinaryBook15 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19225,6 +19390,37 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &351197984
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 351197985}
+  m_Layer: 0
+  m_Name: SpawnSpot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &351197985
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351197984}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.31, z: -7.87}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1670323592}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &354860703
 GameObject:
   m_ObjectHideFlags: 0
@@ -19241,7 +19437,7 @@ GameObject:
   - component: {fileID: 354860709}
   m_Layer: 0
   m_Name: OrdinaryBook43 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19527,7 +19723,7 @@ GameObject:
   - component: {fileID: 360753981}
   m_Layer: 0
   m_Name: OrdinaryBook40 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19813,7 +20009,7 @@ GameObject:
   - component: {fileID: 361940514}
   m_Layer: 0
   m_Name: OrdinaryBook65 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20100,7 +20296,7 @@ GameObject:
   - component: {fileID: 368313927}
   m_Layer: 0
   m_Name: Book_35
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20382,7 +20578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: a1346be765187774c80ddb87677051a5, type: 2}
+  bookData: {fileID: 11400000, guid: a1346be765187774c80ddb87677051a5, type: 2}
 --- !u!1 &375848351
 GameObject:
   m_ObjectHideFlags: 0
@@ -20399,7 +20595,7 @@ GameObject:
   - component: {fileID: 375848357}
   m_Layer: 0
   m_Name: OrdinaryBook19 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20685,7 +20881,7 @@ GameObject:
   - component: {fileID: 380927259}
   m_Layer: 0
   m_Name: OrdinaryBook12 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21023,7 +21219,7 @@ GameObject:
   - component: {fileID: 387926792}
   m_Layer: 0
   m_Name: OrdinaryBook50 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21309,7 +21505,7 @@ GameObject:
   - component: {fileID: 394170876}
   m_Layer: 0
   m_Name: OrdinaryBook66 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21595,7 +21791,7 @@ GameObject:
   - component: {fileID: 399568411}
   m_Layer: 0
   m_Name: OrdinaryBook13 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21879,7 +22075,7 @@ GameObject:
   - component: {fileID: 402329886}
   m_Layer: 0
   m_Name: Book_43
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22092,7 +22288,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: f6f9e7d095b4ab3478548364b11f2d66, type: 2}
+  bookData: {fileID: 11400000, guid: f6f9e7d095b4ab3478548364b11f2d66, type: 2}
 --- !u!1 &402820354
 GameObject:
   m_ObjectHideFlags: 0
@@ -22109,7 +22305,7 @@ GameObject:
   - component: {fileID: 402820360}
   m_Layer: 0
   m_Name: OrdinaryBook41 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22500,7 +22696,7 @@ GameObject:
   - component: {fileID: 416623709}
   m_Layer: 0
   m_Name: OrdinaryBook1 (6)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22846,7 +23042,7 @@ GameObject:
   - component: {fileID: 439409286}
   m_Layer: 0
   m_Name: OrdinaryBook55 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -23116,32 +23312,6 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
---- !u!1 &442512778 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: -7710054203142192138, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
-  m_PrefabInstance: {fileID: 1602913235}
-  m_PrefabAsset: {fileID: 0}
---- !u!65 &442512782
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 442512778}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.10315633, y: 7.544837, z: 2.7932334}
-  m_Center: {x: 1.4179713, y: -0.317338, z: 1.7542642}
 --- !u!1 &443858190
 GameObject:
   m_ObjectHideFlags: 0
@@ -23158,7 +23328,7 @@ GameObject:
   - component: {fileID: 443858196}
   m_Layer: 0
   m_Name: OrdinaryBook34 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -23444,7 +23614,7 @@ GameObject:
   - component: {fileID: 461108158}
   m_Layer: 0
   m_Name: OrdinaryBook2 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -23714,6 +23884,73 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &464729243
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 464729244}
+  - component: {fileID: 464729245}
+  - component: {fileID: 464729246}
+  m_Layer: 0
+  m_Name: BookSubmissionZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &464729244
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464729243}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.01274}
+  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 924273550}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &464729245
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464729243}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.8158891, y: 1.3416089, z: 0.19530548}
+  m_Center: {x: 0.034615252, y: 0.003411174, z: -0.40234867}
+--- !u!114 &464729246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464729243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 414cc44d88be71346bbe7f2ea24c8c63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  npcManager: {fileID: 762495712}
 --- !u!1 &466492857
 GameObject:
   m_ObjectHideFlags: 0
@@ -23728,7 +23965,7 @@ GameObject:
   - component: {fileID: 466492861}
   m_Layer: 0
   m_Name: Book_5
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -23941,7 +24178,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 60fa7fe54cc0bd143bf1a3a4929bca2f, type: 2}
+  bookData: {fileID: 11400000, guid: 60fa7fe54cc0bd143bf1a3a4929bca2f, type: 2}
 --- !u!1 &471842863
 GameObject:
   m_ObjectHideFlags: 0
@@ -24041,7 +24278,7 @@ GameObject:
   - component: {fileID: 476548151}
   m_Layer: 0
   m_Name: OrdinaryBook37 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -24328,7 +24565,7 @@ GameObject:
   - component: {fileID: 476831910}
   m_Layer: 0
   m_Name: Book_15
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -24610,7 +24847,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: a8533dc5d7283114d8c7e5e2754221d0, type: 2}
+  bookData: {fileID: 11400000, guid: a8533dc5d7283114d8c7e5e2754221d0, type: 2}
 --- !u!1 &478727272
 GameObject:
   m_ObjectHideFlags: 0
@@ -24793,7 +25030,7 @@ GameObject:
   - component: {fileID: 483735463}
   m_Layer: 0
   m_Name: OrdinaryBook56 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25376,7 +25613,7 @@ GameObject:
   - component: {fileID: 529580699}
   m_Layer: 0
   m_Name: OrdinaryBook17 (6)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25662,7 +25899,7 @@ GameObject:
   - component: {fileID: 536167423}
   m_Layer: 0
   m_Name: OrdinaryBook26 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26053,7 +26290,7 @@ GameObject:
   - component: {fileID: 542092136}
   m_Layer: 0
   m_Name: OrdinaryBook23 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26339,7 +26576,7 @@ GameObject:
   - component: {fileID: 545370181}
   m_Layer: 0
   m_Name: OrdinaryBook9 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26625,7 +26862,7 @@ GameObject:
   - component: {fileID: 547208744}
   m_Layer: 0
   m_Name: OrdinaryBook8 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26911,7 +27148,7 @@ GameObject:
   - component: {fileID: 550014061}
   m_Layer: 0
   m_Name: OrdinaryBook28 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27306,7 +27543,7 @@ GameObject:
   - component: {fileID: 563197293}
   m_Layer: 0
   m_Name: OrdinaryBook11 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27592,7 +27829,7 @@ GameObject:
   - component: {fileID: 564638226}
   m_Layer: 0
   m_Name: OrdinaryBook53 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27878,7 +28115,7 @@ GameObject:
   - component: {fileID: 565361795}
   m_Layer: 0
   m_Name: OrdinaryBook17 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28190,7 +28427,7 @@ GameObject:
   - component: {fileID: 569125831}
   m_Layer: 0
   m_Name: OrdinaryBook37 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28772,7 +29009,10 @@ PrefabInstance:
     - {fileID: 8561216229950429183, guid: 0c06aee5a1a794cea9b729270a145c2d, type: 3}
     - {fileID: 8402145155677860927, guid: 0c06aee5a1a794cea9b729270a145c2d, type: 3}
     - {fileID: 5599241542795200421, guid: 0c06aee5a1a794cea9b729270a145c2d, type: 3}
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0c06aee5a1a794cea9b729270a145c2d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 849185120}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0c06aee5a1a794cea9b729270a145c2d, type: 3}
 --- !u!1 &585890895 stripped
@@ -28843,7 +29083,7 @@ GameObject:
   - component: {fileID: 593129408}
   m_Layer: 0
   m_Name: OrdinaryBook22 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -29129,7 +29369,7 @@ GameObject:
   - component: {fileID: 596090590}
   m_Layer: 0
   m_Name: OrdinaryBook36 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -29441,7 +29681,7 @@ GameObject:
   - component: {fileID: 610961859}
   m_Layer: 0
   m_Name: OrdinaryBook62 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -29727,7 +29967,7 @@ GameObject:
   - component: {fileID: 614251032}
   m_Layer: 0
   m_Name: OrdinaryBook43 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30013,7 +30253,7 @@ GameObject:
   - component: {fileID: 620143020}
   m_Layer: 0
   m_Name: OrdinaryBook12 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30299,7 +30539,7 @@ GameObject:
   - component: {fileID: 621631797}
   m_Layer: 0
   m_Name: OrdinaryBook17 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30725,7 +30965,7 @@ GameObject:
   - component: {fileID: 630302391}
   m_Layer: 0
   m_Name: OrdinaryBook45 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31011,7 +31251,7 @@ GameObject:
   - component: {fileID: 640302725}
   m_Layer: 0
   m_Name: OrdinaryBook27 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31507,7 +31747,7 @@ GameObject:
   - component: {fileID: 660431137}
   m_Layer: 0
   m_Name: OrdinaryBook58 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31793,7 +32033,7 @@ GameObject:
   - component: {fileID: 662465674}
   m_Layer: 0
   m_Name: OrdinaryBook43 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32079,7 +32319,7 @@ GameObject:
   - component: {fileID: 662730759}
   m_Layer: 0
   m_Name: OrdinaryBook49 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32365,7 +32605,7 @@ GameObject:
   - component: {fileID: 666876695}
   m_Layer: 0
   m_Name: OrdinaryBook41 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32719,7 +32959,7 @@ GameObject:
   - component: {fileID: 674603768}
   m_Layer: 0
   m_Name: OrdinaryBook14 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -33114,7 +33354,7 @@ GameObject:
   - component: {fileID: 681801137}
   m_Layer: 0
   m_Name: OrdinaryBook31 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -33401,7 +33641,7 @@ GameObject:
   - component: {fileID: 687675258}
   m_Layer: 0
   m_Name: Book_42
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -33683,7 +33923,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: debe80f4ad2c3af42afd49847ef5883c, type: 2}
+  bookData: {fileID: 11400000, guid: debe80f4ad2c3af42afd49847ef5883c, type: 2}
 --- !u!1 &688043226 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1114568563411266061, guid: b5287b16f7a41804786fcb51235b5b0f, type: 3}
@@ -33727,7 +33967,7 @@ GameObject:
   - component: {fileID: 695929096}
   m_Layer: 0
   m_Name: Book_32
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34009,7 +34249,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 1aed201c67eaa0642a5f8db0411b8824, type: 2}
+  bookData: {fileID: 11400000, guid: 1aed201c67eaa0642a5f8db0411b8824, type: 2}
 --- !u!1 &700189820
 GameObject:
   m_ObjectHideFlags: 0
@@ -34026,7 +34266,7 @@ GameObject:
   - component: {fileID: 700189826}
   m_Layer: 0
   m_Name: OrdinaryBook42 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34406,7 +34646,7 @@ GameObject:
   - component: {fileID: 711527196}
   m_Layer: 0
   m_Name: OrdinaryBook31 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34692,7 +34932,7 @@ GameObject:
   - component: {fileID: 716051988}
   m_Layer: 0
   m_Name: OrdinaryBook299
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34978,7 +35218,7 @@ GameObject:
   - component: {fileID: 716926699}
   m_Layer: 0
   m_Name: OrdinaryBook12 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -35291,7 +35531,7 @@ GameObject:
   - component: {fileID: 732404776}
   m_Layer: 0
   m_Name: Book_37
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -35573,7 +35813,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 87cc572c4efdd134181b0d69f0da879f, type: 2}
+  bookData: {fileID: 11400000, guid: 87cc572c4efdd134181b0d69f0da879f, type: 2}
 --- !u!1 &736740029
 GameObject:
   m_ObjectHideFlags: 0
@@ -35590,7 +35830,7 @@ GameObject:
   - component: {fileID: 736740035}
   m_Layer: 0
   m_Name: OrdinaryBook42 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -35876,7 +36116,7 @@ GameObject:
   - component: {fileID: 737474996}
   m_Layer: 0
   m_Name: OrdinaryBook11 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -36162,7 +36402,7 @@ GameObject:
   - component: {fileID: 745545035}
   m_Layer: 0
   m_Name: OrdinaryBook16 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -36515,6 +36755,111 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 747701102}
   m_Mesh: {fileID: 1050974422812936719, guid: f8407fb4d47ff6d4db36e09c5ce72b93, type: 3}
+--- !u!1 &750574092
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 750574093}
+  - component: {fileID: 750574096}
+  - component: {fileID: 750574095}
+  - component: {fileID: 750574094}
+  m_Layer: 0
+  m_Name: Stairs
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &750574093
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 750574092}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.2053219, w: 0.9786945}
+  m_LocalPosition: {x: 1.801, y: 0.43, z: -2.1761}
+  m_LocalScale: {x: 2.2105832, y: 0.2, z: 0.88526314}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1681001041}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -23.697}
+--- !u!65 &750574094
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 750574092}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &750574095
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 750574092}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 84e568ca56aca6e43979ec6f56df6b8a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &750574096
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 750574092}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &752289573 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
@@ -36540,12 +36885,44 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1.6630573, z: 0.4865025}
-  m_Center: {x: 0, y: 0.84242916, z: -0.021897182}
+  m_Size: {x: 0.61266506, y: 1.6630573, z: 0.4865025}
+  m_Center: {x: -0.028535366, y: 0.84242916, z: -0.021897182}
+--- !u!54 &752289578
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 752289573}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 0
+--- !u!4 &752289579 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
+  m_PrefabInstance: {fileID: 1358745089}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &761113493 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -1585213108788019766, guid: b5287b16f7a41804786fcb51235b5b0f, type: 3}
@@ -36583,7 +36960,7 @@ GameObject:
   - component: {fileID: 762495713}
   - component: {fileID: 762495712}
   m_Layer: 0
-  m_Name: GameObject_Test
+  m_Name: NPCManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -36601,12 +36978,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49c17a7f1864cf746b89b408ca53958a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  centerNoticePanel: {fileID: 1651066526}
+  centerNoticeText: {fileID: 225013907}
+  introDisplayDuration: 3
+  mode: 0
+  npcEntries:
+  - label: Boy
+    npcAnimator: {fileID: 752289574}
+    request: {fileID: 11400000, guid: ca4d248e43b7d4b4f969e4792cf1cd36, type: 2}
+  - label: Student
+    npcAnimator: {fileID: 1009996174}
+    request: {fileID: 11400000, guid: a3044b6299589544faf77be27df3f957, type: 2}
+  - label: ElderlyMan
+    npcAnimator: {fileID: 912208206}
+    request: {fileID: 11400000, guid: 160a0c3abd2f2cd44bbf005825425476, type: 2}
+  - label: Man
+    npcAnimator: {fileID: 1274677839}
+    request: {fileID: 11400000, guid: e7fb1a84b2d13214e84a8ea1dbc8b31d, type: 2}
+  - label: Woman
+    npcAnimator: {fileID: 1191656543}
+    request: {fileID: 11400000, guid: 5f53db51f5ee2674f82140f148d02d50, type: 2}
   allRequests:
   - {fileID: 11400000, guid: de75b0348da9fd24a84b5797568c6386, type: 2}
-  dialogueText: {fileID: 2108088682}
   npcAnimator: {fileID: 752289574}
+  dialoguePanel: {fileID: 1923613945}
+  dialogueText: {fileID: 2108088682}
+  missionText: {fileID: 1822475863}
+  typingSpeed: 0.05
+  talkTriggerDistance: 2.5
+  spawnSpot: {fileID: 351197985}
   counterSpot: {fileID: 1381108758}
-  walkSpeed: 1.5
+  exitSpot: {fileID: 1480593827}
+  playerCamera: {fileID: 260736187}
+  walkSpeed: 1
 --- !u!4 &762495713
 Transform:
   m_ObjectHideFlags: 0
@@ -36776,7 +37180,7 @@ GameObject:
   - component: {fileID: 778767180}
   m_Layer: 0
   m_Name: Book_29
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -36989,7 +37393,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 4b93795d766b24b488f259c8eb7d9e46, type: 2}
+  bookData: {fileID: 11400000, guid: 4b93795d766b24b488f259c8eb7d9e46, type: 2}
 --- !u!1 &782631301 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 608610296779043709, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
@@ -37032,7 +37436,7 @@ GameObject:
   - component: {fileID: 783449065}
   m_Layer: 0
   m_Name: OrdinaryBook35 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -37449,7 +37853,7 @@ GameObject:
   - component: {fileID: 819179102}
   m_Layer: 0
   m_Name: OrdinaryBook11 (7)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -37735,7 +38139,7 @@ GameObject:
   - component: {fileID: 822643393}
   m_Layer: 0
   m_Name: OrdinaryBook17 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -38021,7 +38425,7 @@ GameObject:
   - component: {fileID: 823313326}
   m_Layer: 0
   m_Name: OrdinaryBook4 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -38334,7 +38738,7 @@ GameObject:
   - component: {fileID: 830708315}
   m_Layer: 0
   m_Name: Book_40
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -38616,7 +39020,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 0f1c8a08baaaea04da29fb5ef337b05d, type: 2}
+  bookData: {fileID: 11400000, guid: 0f1c8a08baaaea04da29fb5ef337b05d, type: 2}
 --- !u!1 &845730220
 GameObject:
   m_ObjectHideFlags: 0
@@ -38633,7 +39037,7 @@ GameObject:
   - component: {fileID: 845730226}
   m_Layer: 0
   m_Name: OrdinaryBook7 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -38919,7 +39323,7 @@ GameObject:
   - component: {fileID: 846309931}
   m_Layer: 0
   m_Name: OrdinaryBook4 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39189,6 +39593,169 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &849185119
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 849185120}
+  - component: {fileID: 849185124}
+  - component: {fileID: 849185123}
+  - component: {fileID: 849185122}
+  - component: {fileID: 849185121}
+  - component: {fileID: 849185127}
+  - component: {fileID: 849185126}
+  m_Layer: 0
+  m_Name: BoxCollider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &849185120
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1280161687}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &849185121
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.46003342, y: 3.1157491, z: 0.45327377}
+  m_Center: {x: 6.743829, y: 1.1959776, z: -0.7156929}
+--- !u!65 &849185122
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.92558193, y: 3.2058752, z: 0.42121625}
+  m_Center: {x: 2.3065195, y: 1.2413322, z: -0.69298303}
+--- !u!65 &849185123
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.92898273, y: 3.16306, z: 0.47007418}
+  m_Center: {x: -2.339817, y: 1.2042626, z: -0.7061839}
+--- !u!65 &849185124
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.47498608, y: 3.1780608, z: 0.45841706}
+  m_Center: {x: -6.7497563, y: 1.2011312, z: -0.7070916}
+--- !u!65 &849185126
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.9262667, y: 3.1305845, z: 7.6024275}
+  m_Center: {x: -2.323585, y: 1.0652922, z: -6.7684608}
+--- !u!65 &849185127
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 849185119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.49379826, y: 2.6825318, z: 7.5273533}
+  m_Center: {x: -6.716762, y: 0.9949167, z: -6.762698}
 --- !u!1 &857091162
 GameObject:
   m_ObjectHideFlags: 0
@@ -39205,7 +39772,7 @@ GameObject:
   - component: {fileID: 857091168}
   m_Layer: 0
   m_Name: OrdinaryBook33 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39492,7 +40059,7 @@ GameObject:
   - component: {fileID: 862182441}
   m_Layer: 0
   m_Name: Book_11
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39774,7 +40341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 8f72aa99190dc2248a40eb8640b8b7d0, type: 2}
+  bookData: {fileID: 11400000, guid: 8f72aa99190dc2248a40eb8640b8b7d0, type: 2}
 --- !u!1 &882541313
 GameObject:
   m_ObjectHideFlags: 0
@@ -39791,7 +40358,7 @@ GameObject:
   - component: {fileID: 882541319}
   m_Layer: 0
   m_Name: OrdinaryBook2 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40077,7 +40644,7 @@ GameObject:
   - component: {fileID: 882598771}
   m_Layer: 0
   m_Name: OrdinaryBook11 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40363,7 +40930,7 @@ GameObject:
   - component: {fileID: 885777969}
   m_Layer: 0
   m_Name: OrdinaryBook20 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40649,7 +41216,7 @@ GameObject:
   - component: {fileID: 886210247}
   m_Layer: 0
   m_Name: OrdinaryBook25 (6)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40935,7 +41502,7 @@ GameObject:
   - component: {fileID: 892049129}
   m_Layer: 0
   m_Name: OrdinaryBook22 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -41221,7 +41788,7 @@ GameObject:
   - component: {fileID: 892300072}
   m_Layer: 0
   m_Name: OrdinaryBook50 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -41533,7 +42100,7 @@ GameObject:
   - component: {fileID: 895082625}
   m_Layer: 0
   m_Name: OrdinaryBook63 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -41817,7 +42384,7 @@ GameObject:
   - component: {fileID: 901960813}
   m_Layer: 0
   m_Name: Book_17
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -42030,7 +42597,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: ef0e4f148adee8c4e9416bdbeaa752d1, type: 2}
+  bookData: {fileID: 11400000, guid: ef0e4f148adee8c4e9416bdbeaa752d1, type: 2}
 --- !u!1 &906969862 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -7623468522290961895, guid: b5287b16f7a41804786fcb51235b5b0f, type: 3}
@@ -42057,6 +42624,69 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.020000005, y: 0.02, z: 0.019999994}
   m_Center: {x: -0.000000029802322, y: 0, z: -0.000000059604645}
+--- !u!1 &912208204 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+  m_PrefabInstance: {fileID: 1632865334}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &912208205 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+  m_PrefabInstance: {fileID: 1632865334}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &912208206 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+  m_PrefabInstance: {fileID: 1632865334}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &912208207
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912208204}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6260608, y: 1.8747659, z: 0.565169}
+  m_Center: {x: -0.051299006, y: 1.0793409, z: 0.046407983}
+--- !u!54 &912208208
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912208204}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 0
 --- !u!1 &914522341
 GameObject:
   m_ObjectHideFlags: 0
@@ -42073,7 +42703,7 @@ GameObject:
   - component: {fileID: 914522347}
   m_Layer: 0
   m_Name: OrdinaryBook30 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -42359,7 +42989,7 @@ GameObject:
   - component: {fileID: 915969481}
   m_Layer: 0
   m_Name: OrdinaryBook1 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -42645,7 +43275,7 @@ GameObject:
   - component: {fileID: 920293516}
   m_Layer: 0
   m_Name: OrdinaryBook48 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -42931,7 +43561,7 @@ GameObject:
   - component: {fileID: 920382532}
   m_Layer: 0
   m_Name: OrdinaryBook40 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43282,39 +43912,51 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1670323592}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: -8.281885
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.43483043
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.974
+      value: 5.922943
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071067
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.7071068
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -43322,17 +43964,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
       propertyPath: m_Name
-      value: table
+      value: table(checkpoint)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 464729244}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 155477921}
   m_SourcePrefab: {fileID: 100100000, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+--- !u!4 &924273550 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e5e07cfdeed7c824696c9f333f3a86de, type: 3}
+  m_PrefabInstance: {fileID: 924273549}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &927297305
 GameObject:
   m_ObjectHideFlags: 0
@@ -43349,7 +44002,7 @@ GameObject:
   - component: {fileID: 927297311}
   m_Layer: 0
   m_Name: OrdinaryBook63 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43635,7 +44288,7 @@ GameObject:
   - component: {fileID: 931945801}
   m_Layer: 0
   m_Name: OrdinaryBook15 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43921,7 +44574,7 @@ GameObject:
   - component: {fileID: 937236676}
   m_Layer: 0
   m_Name: OrdinaryBook23 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44207,7 +44860,7 @@ GameObject:
   - component: {fileID: 937664640}
   m_Layer: 0
   m_Name: OrdinaryBook25 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44491,7 +45144,7 @@ GameObject:
   - component: {fileID: 938875751}
   m_Layer: 0
   m_Name: Book_25
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44704,7 +45357,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 8182dbc8b9c6eeb4688af96f6a2b03c9, type: 2}
+  bookData: {fileID: 11400000, guid: 8182dbc8b9c6eeb4688af96f6a2b03c9, type: 2}
 --- !u!1 &957439984
 GameObject:
   m_ObjectHideFlags: 0
@@ -44721,7 +45374,7 @@ GameObject:
   - component: {fileID: 957439990}
   m_Layer: 0
   m_Name: OrdinaryBook10 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45007,7 +45660,7 @@ GameObject:
   - component: {fileID: 961535919}
   m_Layer: 0
   m_Name: OrdinaryBook10 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45293,7 +45946,7 @@ GameObject:
   - component: {fileID: 963415883}
   m_Layer: 0
   m_Name: OrdinaryBook14 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45579,7 +46232,7 @@ GameObject:
   - component: {fileID: 964761733}
   m_Layer: 0
   m_Name: OrdinaryBook29 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45865,7 +46518,7 @@ GameObject:
   - component: {fileID: 971062594}
   m_Layer: 0
   m_Name: OrdinaryBook24 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -46151,7 +46804,7 @@ GameObject:
   - component: {fileID: 978500731}
   m_Layer: 0
   m_Name: OrdinaryBook32 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -46437,7 +47090,7 @@ GameObject:
   - component: {fileID: 983143917}
   m_Layer: 0
   m_Name: OrdinaryBook50 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -46775,7 +47428,7 @@ GameObject:
   - component: {fileID: 998150884}
   m_Layer: 0
   m_Name: OrdinaryBook9 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47061,7 +47714,7 @@ GameObject:
   - component: {fileID: 999861870}
   m_Layer: 0
   m_Name: OrdinaryBook18 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47347,7 +48000,7 @@ GameObject:
   - component: {fileID: 1000936960}
   m_Layer: 0
   m_Name: OrdinaryBook65 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47633,7 +48286,7 @@ GameObject:
   - component: {fileID: 1004349589}
   m_Layer: 0
   m_Name: OrdinaryBook44 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47919,7 +48572,7 @@ GameObject:
   - component: {fileID: 1006934090}
   m_Layer: 0
   m_Name: OrdinaryBook14 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -48203,7 +48856,7 @@ GameObject:
   - component: {fileID: 1007711551}
   m_Layer: 0
   m_Name: Book_44
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -48416,7 +49069,153 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 139549ab3c7ec154f95428551172537c, type: 2}
+  bookData: {fileID: 11400000, guid: 139549ab3c7ec154f95428551172537c, type: 2}
+--- !u!1001 &1009996170
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1069463868}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.043514773
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.841987
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.67552894
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.73733354
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -95.01
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_Name
+      value: Student
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 1a7527fc9b5f16c4aa0a048f0d904043, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1009996173}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1009996175}
+  m_SourcePrefab: {fileID: 100100000, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+--- !u!4 &1009996171 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+  m_PrefabInstance: {fileID: 1009996170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1009996172 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+  m_PrefabInstance: {fileID: 1009996170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1009996173
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1009996172}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.60629994, y: 1.8141763, z: 0.5228348}
+  m_Center: {x: -0.025393635, y: 0.90371454, z: -0.027252674}
+--- !u!95 &1009996174 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: 30db9d6b5441b7a41abf68966381e600, type: 3}
+  m_PrefabInstance: {fileID: 1009996170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &1009996175
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1009996172}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 0
 --- !u!1 &1010194614
 GameObject:
   m_ObjectHideFlags: 0
@@ -48433,7 +49232,7 @@ GameObject:
   - component: {fileID: 1010194620}
   m_Layer: 0
   m_Name: OrdinaryBook11 (6)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -48719,7 +49518,7 @@ GameObject:
   - component: {fileID: 1011790272}
   m_Layer: 0
   m_Name: OrdinaryBook26 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49005,7 +49804,7 @@ GameObject:
   - component: {fileID: 1016450406}
   m_Layer: 0
   m_Name: OrdinaryBook8 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49291,7 +50090,7 @@ GameObject:
   - component: {fileID: 1023197734}
   m_Layer: 0
   m_Name: OrdinaryBook36 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49578,7 +50377,7 @@ GameObject:
   - component: {fileID: 1043982491}
   m_Layer: 0
   m_Name: Book_38
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49860,7 +50659,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: cfc1dcc33de5b654dac35dcc6da05384, type: 2}
+  bookData: {fileID: 11400000, guid: cfc1dcc33de5b654dac35dcc6da05384, type: 2}
 --- !u!1 &1045986089
 GameObject:
   m_ObjectHideFlags: 0
@@ -49960,7 +50759,7 @@ GameObject:
   - component: {fileID: 1049126916}
   m_Layer: 0
   m_Name: OrdinaryBook45 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -50256,6 +51055,44 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.020000001, y: 0.02, z: 0.019999996}
   m_Center: {x: -0.0000014305115, y: 0, z: 0}
+--- !u!1 &1058902564
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1058902565}
+  m_Layer: 5
+  m_Name: Mission
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1058902565
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1058902564}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1679745034}
+  - {fileID: 1592848466}
+  - {fileID: 1822475862}
+  m_Father: {fileID: 2018681367}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1065461963
 GameObject:
   m_ObjectHideFlags: 0
@@ -50375,7 +51212,7 @@ GameObject:
   - component: {fileID: 1068890604}
   m_Layer: 0
   m_Name: Book_16
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -50588,7 +51425,43 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 255398c851c339d41aaa8445cf9d829f, type: 2}
+  bookData: {fileID: 11400000, guid: 255398c851c339d41aaa8445cf9d829f, type: 2}
+--- !u!1 &1069463867
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1069463868}
+  m_Layer: 0
+  m_Name: NPC
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1069463868
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1069463867}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 752289579}
+  - {fileID: 1009996171}
+  - {fileID: 912208205}
+  - {fileID: 1274677836}
+  - {fileID: 1191656539}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1075090301
 GameObject:
   m_ObjectHideFlags: 0
@@ -50605,7 +51478,7 @@ GameObject:
   - component: {fileID: 1075090307}
   m_Layer: 0
   m_Name: OrdinaryBook38 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -50917,7 +51790,7 @@ GameObject:
   - component: {fileID: 1099273557}
   m_Layer: 0
   m_Name: OrdinaryBook32 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -51203,7 +52076,7 @@ GameObject:
   - component: {fileID: 1099560727}
   m_Layer: 0
   m_Name: OrdinaryBook24 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -51620,7 +52493,7 @@ GameObject:
   - component: {fileID: 1111508035}
   m_Layer: 0
   m_Name: OrdinaryBook42 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -51906,7 +52779,7 @@ GameObject:
   - component: {fileID: 1117455065}
   m_Layer: 0
   m_Name: OrdinaryBook27 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -52192,7 +53065,7 @@ GameObject:
   - component: {fileID: 1117878040}
   m_Layer: 0
   m_Name: OrdinaryBook42 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -52583,7 +53456,7 @@ GameObject:
   - component: {fileID: 1119022400}
   m_Layer: 0
   m_Name: OrdinaryBook25 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -52895,7 +53768,7 @@ GameObject:
   - component: {fileID: 1129698753}
   m_Layer: 0
   m_Name: OrdinaryBook30 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -53286,7 +54159,7 @@ GameObject:
   - component: {fileID: 1137995211}
   m_Layer: 0
   m_Name: OrdinaryBook53 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -53572,7 +54445,7 @@ GameObject:
   - component: {fileID: 1147321191}
   m_Layer: 0
   m_Name: OrdinaryBook38 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -53858,7 +54731,7 @@ GameObject:
   - component: {fileID: 1151934500}
   m_Layer: 0
   m_Name: OrdinaryBook57 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -54144,7 +55017,7 @@ GameObject:
   - component: {fileID: 1155318858}
   m_Layer: 0
   m_Name: OrdinaryBook46 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -54430,7 +55303,7 @@ GameObject:
   - component: {fileID: 1159530048}
   m_Layer: 0
   m_Name: OrdinaryBook40 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -54716,7 +55589,7 @@ GameObject:
   - component: {fileID: 1161507170}
   m_Layer: 0
   m_Name: OrdinaryBook29 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -55002,7 +55875,7 @@ GameObject:
   - component: {fileID: 1163416629}
   m_Layer: 0
   m_Name: OrdinaryBook56 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -55272,6 +56145,111 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &1165211871
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1165211872}
+  - component: {fileID: 1165211875}
+  - component: {fileID: 1165211874}
+  - component: {fileID: 1165211873}
+  m_Layer: 0
+  m_Name: Stairs (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1165211872
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165211871}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.2053219, w: 0.9786945}
+  m_LocalPosition: {x: 1.801, y: 0.43, z: 1.648}
+  m_LocalScale: {x: 2.2105832, y: 0.2, z: 0.88526314}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1681001041}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -23.697}
+--- !u!65 &1165211873
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165211871}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1165211874
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165211871}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 84e568ca56aca6e43979ec6f56df6b8a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1165211875
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165211871}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1169191174
 GameObject:
   m_ObjectHideFlags: 0
@@ -55288,7 +56266,7 @@ GameObject:
   - component: {fileID: 1169191180}
   m_Layer: 0
   m_Name: OrdinaryBook48 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -55574,7 +56552,7 @@ GameObject:
   - component: {fileID: 1172290861}
   m_Layer: 0
   m_Name: OrdinaryBook5 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -55884,7 +56862,7 @@ GameObject:
   - component: {fileID: 1189604945}
   m_Layer: 0
   m_Name: Book_21
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -56097,7 +57075,153 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 184ec094447e95c41a31718a7c75abcd, type: 2}
+  bookData: {fileID: 11400000, guid: 184ec094447e95c41a31718a7c75abcd, type: 2}
+--- !u!1001 &1191656538
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1069463868}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.106
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.627
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6922493
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7216585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -92.383
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_Name
+      value: Woman
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 930587c2ca420934f88000b4e3d44d85, type: 2}
+    - target: {fileID: 5866666021909216657, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1191656542}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1191656541}
+  m_SourcePrefab: {fileID: 100100000, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+--- !u!4 &1191656539 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+  m_PrefabInstance: {fileID: 1191656538}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1191656540 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+  m_PrefabInstance: {fileID: 1191656538}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1191656541
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1191656540}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5118928, y: 1.602709, z: 0.40409267}
+  m_Center: {x: -0.034541667, y: 0.9100187, z: 0.09353525}
+--- !u!54 &1191656542
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1191656540}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 0
+--- !u!95 &1191656543 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+  m_PrefabInstance: {fileID: 1191656538}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1193513546
 GameObject:
   m_ObjectHideFlags: 0
@@ -56245,7 +57369,7 @@ GameObject:
   - component: {fileID: 1216383796}
   m_Layer: 0
   m_Name: OrdinaryBook46 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -56532,7 +57656,7 @@ GameObject:
   - component: {fileID: 1221310497}
   m_Layer: 0
   m_Name: Book_41
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -56814,7 +57938,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 0e81e4e1343174243af7d45f08b7c5ea, type: 2}
+  bookData: {fileID: 11400000, guid: 0e81e4e1343174243af7d45f08b7c5ea, type: 2}
 --- !u!1 &1225815297 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -4172391539724814080, guid: b5287b16f7a41804786fcb51235b5b0f, type: 3}
@@ -56857,7 +57981,7 @@ GameObject:
   - component: {fileID: 1228539283}
   m_Layer: 0
   m_Name: OrdinaryBook42 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -57187,6 +58311,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6232745470614056090, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_SlopeLimit
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 6232745470614056090, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+      propertyPath: m_StepOffset
+      value: 0.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -57230,7 +58362,7 @@ GameObject:
   - component: {fileID: 1234421619}
   m_Layer: 0
   m_Name: OrdinaryBook11 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -57516,7 +58648,7 @@ GameObject:
   - component: {fileID: 1235493938}
   m_Layer: 0
   m_Name: OrdinaryBook6 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -57810,8 +58942,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.8990982, y: 7.5757074, z: 0.5900398}
-  m_Center: {x: 0.00038313866, y: -0.3204627, z: 0.65471697}
+  m_Size: {x: 2.230617, y: 7.5757074, z: 0.59003985}
+  m_Center: {x: -0.3338573, y: -0.3204627, z: 0.65471697}
 --- !u!1 &1247382067
 GameObject:
   m_ObjectHideFlags: 0
@@ -57828,7 +58960,7 @@ GameObject:
   - component: {fileID: 1247382073}
   m_Layer: 0
   m_Name: OrdinaryBook34 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -58114,7 +59246,7 @@ GameObject:
   - component: {fileID: 1255685952}
   m_Layer: 0
   m_Name: OrdinaryBook15 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -58400,7 +59532,7 @@ GameObject:
   - component: {fileID: 1261154035}
   m_Layer: 0
   m_Name: OrdinaryBook60 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -58791,7 +59923,7 @@ GameObject:
   - component: {fileID: 1267774059}
   m_Layer: 0
   m_Name: OrdinaryBook7 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -59077,7 +60209,7 @@ GameObject:
   - component: {fileID: 1269456761}
   m_Layer: 0
   m_Name: OrdinaryBook59 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -59361,7 +60493,7 @@ GameObject:
   - component: {fileID: 1272219688}
   m_Layer: 0
   m_Name: Book_19
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -59574,7 +60706,141 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: e8e8bf75e157b4b469b3a33babd7b305, type: 2}
+  bookData: {fileID: 11400000, guid: e8e8bf75e157b4b469b3a33babd7b305, type: 2}
+--- !u!1001 &1274677835
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1069463868}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.048949894
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.2368188
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7046868
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.70951855
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90.392
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_Name
+      value: Man
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 8ef9324aa612d7d4bb050259193cb6ab, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1274677838}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1274677840}
+  m_SourcePrefab: {fileID: 100100000, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+--- !u!4 &1274677836 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+  m_PrefabInstance: {fileID: 1274677835}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1274677837 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+  m_PrefabInstance: {fileID: 1274677835}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1274677838
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1274677837}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5289712, y: 1.7387836, z: 0.37808925}
+  m_Center: {x: -0.0172863, y: 0.85430896, z: -0.010993212}
+--- !u!95 &1274677839 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: 786d03e3591fd3e4396a0e6e1c152313, type: 3}
+  m_PrefabInstance: {fileID: 1274677835}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &1274677840
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1274677837}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 112
+  m_CollisionDetection: 0
 --- !u!1 &1274947956
 GameObject:
   m_ObjectHideFlags: 0
@@ -59591,7 +60857,7 @@ GameObject:
   - component: {fileID: 1274947962}
   m_Layer: 0
   m_Name: OrdinaryBook6 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -59877,7 +61143,7 @@ GameObject:
   - component: {fileID: 1278743239}
   m_Layer: 0
   m_Name: OrdinaryBook29 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -60147,6 +61413,11 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!4 &1280161687 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0c06aee5a1a794cea9b729270a145c2d, type: 3}
+  m_PrefabInstance: {fileID: 584491067}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1282953933
 GameObject:
   m_ObjectHideFlags: 0
@@ -60163,7 +61434,7 @@ GameObject:
   - component: {fileID: 1282953939}
   m_Layer: 0
   m_Name: OrdinaryBook19 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -60475,7 +61746,7 @@ GameObject:
   - component: {fileID: 1284743117}
   m_Layer: 0
   m_Name: OrdinaryBook47 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -60762,7 +62033,7 @@ GameObject:
   - component: {fileID: 1299273047}
   m_Layer: 0
   m_Name: Book_10
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -61044,7 +62315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: ad37ebc1f650b0a439231405084a676d, type: 2}
+  bookData: {fileID: 11400000, guid: ad37ebc1f650b0a439231405084a676d, type: 2}
 --- !u!1 &1299636168
 GameObject:
   m_ObjectHideFlags: 0
@@ -61062,7 +62333,7 @@ GameObject:
   - component: {fileID: 1299636175}
   m_Layer: 0
   m_Name: Book_7
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -61344,7 +62615,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: e77a5957121291c409d71f6086162ce8, type: 2}
+  bookData: {fileID: 11400000, guid: e77a5957121291c409d71f6086162ce8, type: 2}
 --- !u!1 &1315674933
 GameObject:
   m_ObjectHideFlags: 0
@@ -61361,7 +62632,7 @@ GameObject:
   - component: {fileID: 1315674939}
   m_Layer: 0
   m_Name: OrdinaryBook37 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -61647,7 +62918,7 @@ GameObject:
   - component: {fileID: 1316641353}
   m_Layer: 0
   m_Name: OrdinaryBook64 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -61933,7 +63204,7 @@ GameObject:
   - component: {fileID: 1325408267}
   m_Layer: 0
   m_Name: OrdinaryBook21 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -62219,7 +63490,7 @@ GameObject:
   - component: {fileID: 1330224427}
   m_Layer: 0
   m_Name: OrdinaryBook46 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -62505,7 +63776,7 @@ GameObject:
   - component: {fileID: 1330479700}
   m_Layer: 0
   m_Name: OrdinaryBook43 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -62781,11 +64052,11 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1069463868}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.8
+      value: 0.8000001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalScale.y
@@ -62793,11 +64064,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.8
+      value: 0.8000001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.069803916
+      value: 0.07
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalPosition.y
@@ -62805,7 +64076,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.6877139
+      value: 5.41
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalRotation.w
@@ -62813,7 +64084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalRotation.y
@@ -62821,7 +64092,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -62843,6 +64114,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: b17ad325a715e4643865bb25734c6f38, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -62850,6 +64125,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
       insertIndex: -1
       addedObject: {fileID: 752289576}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 752289578}
   m_SourcePrefab: {fileID: 100100000, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
 --- !u!1 &1361067685
 GameObject:
@@ -62867,7 +64145,7 @@ GameObject:
   - component: {fileID: 1361067691}
   m_Layer: 0
   m_Name: OrdinaryBook9 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -63262,7 +64540,7 @@ GameObject:
   - component: {fileID: 1377755331}
   m_Layer: 0
   m_Name: LowPoly (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -63646,7 +64924,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1381108758}
-  - component: {fileID: 1381108759}
   m_Layer: 0
   m_Name: CounterSpot
   m_TagString: Untagged
@@ -63663,19 +64940,54 @@ Transform:
   m_GameObject: {fileID: 1381108757}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -11.13, y: 0.45, z: 4.446}
+  m_LocalPosition: {x: -7.17, y: 0, z: 5.839}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1670323592}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &1381108759
+--- !u!1 &1388133490
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1388133491}
+  - component: {fileID: 1388133492}
+  - component: {fileID: 1388133493}
+  - component: {fileID: 1388133494}
+  - component: {fileID: 1388133495}
+  m_Layer: 0
+  m_Name: BoxCollider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1388133491
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388133490}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1, y: 0.68, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1681001041}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1388133492
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1381108757}
+  m_GameObject: {fileID: 1388133490}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -63688,8 +65000,71 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.34078884, y: 1, z: 1}
-  m_Center: {x: -0.32960558, y: 0, z: 0}
+  m_Size: {x: 0.26617908, y: 3.0738118, z: 0.8040571}
+  m_Center: {x: 0.36691046, y: 1.0369059, z: -3.1077037}
+--- !u!65 &1388133493
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388133490}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.26617914, y: 3.073812, z: 2.9806206}
+  m_Center: {x: 0.3669105, y: 1.036906, z: -0.2868315}
+--- !u!65 &1388133494
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388133490}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.2661791, y: 3.073812, z: 1.9354248}
+  m_Center: {x: 0.3669105, y: 1.0563711, z: 3.1551094}
+--- !u!65 &1388133495
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388133490}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 0.73811936, z: 3.0217643}
+  m_Center: {x: 0, y: -0.13094032, z: -0.31059384}
 --- !u!1 &1392949512
 GameObject:
   m_ObjectHideFlags: 0
@@ -63706,7 +65081,7 @@ GameObject:
   - component: {fileID: 1392949518}
   m_Layer: 0
   m_Name: OrdinaryBook20 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -63992,7 +65367,7 @@ GameObject:
   - component: {fileID: 1395825738}
   m_Layer: 0
   m_Name: OrdinaryBook14 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -64278,7 +65653,7 @@ GameObject:
   - component: {fileID: 1401296696}
   m_Layer: 0
   m_Name: OrdinaryBook52 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -64562,7 +65937,7 @@ GameObject:
   - component: {fileID: 1402905902}
   m_Layer: 0
   m_Name: Book_23
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -64775,7 +66150,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 9f1127687e8552540ab4be2a7d629050, type: 2}
+  bookData: {fileID: 11400000, guid: 9f1127687e8552540ab4be2a7d629050, type: 2}
 --- !u!1 &1406271633
 GameObject:
   m_ObjectHideFlags: 0
@@ -64792,7 +66167,7 @@ GameObject:
   - component: {fileID: 1406271639}
   m_Layer: 0
   m_Name: OrdinaryBook29 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -65104,7 +66479,7 @@ GameObject:
   - component: {fileID: 1413176734}
   m_Layer: 0
   m_Name: OrdinaryBook67 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -65390,7 +66765,7 @@ GameObject:
   - component: {fileID: 1413729779}
   m_Layer: 0
   m_Name: OrdinaryBook28 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -65676,7 +67051,7 @@ GameObject:
   - component: {fileID: 1417201860}
   m_Layer: 0
   m_Name: OrdinaryBook53 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -65962,7 +67337,7 @@ GameObject:
   - component: {fileID: 1420572839}
   m_Layer: 0
   m_Name: OrdinaryBook23 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -66248,7 +67623,7 @@ GameObject:
   - component: {fileID: 1423783939}
   m_Layer: 0
   m_Name: OrdinaryBook39 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -66534,7 +67909,7 @@ GameObject:
   - component: {fileID: 1431882886}
   m_Layer: 0
   m_Name: OrdinaryBook66 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -66820,7 +68195,7 @@ GameObject:
   - component: {fileID: 1432092705}
   m_Layer: 0
   m_Name: OrdinaryBook30 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -67106,7 +68481,7 @@ GameObject:
   - component: {fileID: 1440055925}
   m_Layer: 0
   m_Name: OrdinaryBook67 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -67392,7 +68767,7 @@ GameObject:
   - component: {fileID: 1440456980}
   m_Layer: 0
   m_Name: OrdinaryBook39 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -67678,7 +69053,7 @@ GameObject:
   - component: {fileID: 1450655262}
   m_Layer: 0
   m_Name: OrdinaryBook45 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -67990,7 +69365,7 @@ GameObject:
   - component: {fileID: 1453925738}
   m_Layer: 0
   m_Name: OrdinaryBook54 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -68276,7 +69651,7 @@ GameObject:
   - component: {fileID: 1457136225}
   m_Layer: 0
   m_Name: OrdinaryBook1 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -68588,7 +69963,7 @@ GameObject:
   - component: {fileID: 1458673389}
   m_Layer: 0
   m_Name: OrdinaryBook1 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -68874,7 +70249,7 @@ GameObject:
   - component: {fileID: 1459175885}
   m_Layer: 0
   m_Name: OrdinaryBook35 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -69157,7 +70532,7 @@ GameObject:
   - component: {fileID: 1461604692}
   m_Layer: 0
   m_Name: Old_Book_wldocam_High (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -69373,7 +70748,7 @@ GameObject:
   - component: {fileID: 1461673493}
   m_Layer: 0
   m_Name: OrdinaryBook61 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -69659,7 +71034,7 @@ GameObject:
   - component: {fileID: 1463468894}
   m_Layer: 0
   m_Name: OrdinaryBook22 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -69945,7 +71320,7 @@ GameObject:
   - component: {fileID: 1468677436}
   m_Layer: 0
   m_Name: OrdinaryBook59 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -70231,7 +71606,7 @@ GameObject:
   - component: {fileID: 1470939428}
   m_Layer: 0
   m_Name: OrdinaryBook44 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -70527,6 +71902,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.020000005, y: 0.02, z: 0.019999994}
   m_Center: {x: -0.000000029802322, y: 0, z: 0}
+--- !u!1 &1480593826
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1480593827}
+  m_Layer: 0
+  m_Name: ExitSpot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1480593827
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1480593826}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.15, y: 0.31, z: -7.87}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1670323592}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1481556864
 GameObject:
   m_ObjectHideFlags: 0
@@ -70543,7 +71949,7 @@ GameObject:
   - component: {fileID: 1481556870}
   m_Layer: 0
   m_Name: OrdinaryBook8 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -70855,7 +72261,7 @@ GameObject:
   - component: {fileID: 1485215719}
   m_Layer: 0
   m_Name: OrdinaryBook12 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -71141,7 +72547,7 @@ GameObject:
   - component: {fileID: 1487063766}
   m_Layer: 0
   m_Name: OrdinaryBook48 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -71427,7 +72833,7 @@ GameObject:
   - component: {fileID: 1497044112}
   m_Layer: 0
   m_Name: OrdinaryBook21 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -71713,7 +73119,7 @@ GameObject:
   - component: {fileID: 1499245153}
   m_Layer: 0
   m_Name: OrdinaryBook54 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -72025,7 +73431,7 @@ GameObject:
   - component: {fileID: 1504939764}
   m_Layer: 0
   m_Name: OrdinaryBook41 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -72309,7 +73715,7 @@ GameObject:
   - component: {fileID: 1506396311}
   m_Layer: 0
   m_Name: Book_1
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -72522,7 +73928,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 3cc2018fe3a31bc4c8fa9c2580ae537e, type: 2}
+  bookData: {fileID: 11400000, guid: 3cc2018fe3a31bc4c8fa9c2580ae537e, type: 2}
 --- !u!1 &1507475028
 GameObject:
   m_ObjectHideFlags: 0
@@ -72539,7 +73945,7 @@ GameObject:
   - component: {fileID: 1507475034}
   m_Layer: 0
   m_Name: OrdinaryBook16 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -72821,6 +74227,7 @@ GameObject:
   - component: {fileID: 1512495204}
   - component: {fileID: 1512495203}
   - component: {fileID: 1512495202}
+  - component: {fileID: 1512495206}
   m_Layer: 0
   m_Name: Plane
   m_TagString: Untagged
@@ -72915,6 +74322,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1512495206
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512495201}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1514319626
 GameObject:
   m_ObjectHideFlags: 0
@@ -72931,7 +74359,7 @@ GameObject:
   - component: {fileID: 1514319632}
   m_Layer: 0
   m_Name: OrdinaryBook1 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -73241,7 +74669,7 @@ GameObject:
   - component: {fileID: 1526977998}
   m_Layer: 0
   m_Name: Book_6
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -73454,7 +74882,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: d6bcc4ca456e6ff4fae09329e70856d4, type: 2}
+  bookData: {fileID: 11400000, guid: d6bcc4ca456e6ff4fae09329e70856d4, type: 2}
 --- !u!1 &1546961733
 GameObject:
   m_ObjectHideFlags: 0
@@ -73471,7 +74899,7 @@ GameObject:
   - component: {fileID: 1546961739}
   m_Layer: 0
   m_Name: OrdinaryBook34 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -73783,7 +75211,7 @@ GameObject:
   - component: {fileID: 1552996918}
   m_Layer: 0
   m_Name: OrdinaryBook55 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -74069,7 +75497,7 @@ GameObject:
   - component: {fileID: 1559821469}
   m_Layer: 0
   m_Name: OrdinaryBook23 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -74355,7 +75783,7 @@ GameObject:
   - component: {fileID: 1570617379}
   m_Layer: 0
   m_Name: OrdinaryBook13 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -74639,7 +76067,7 @@ GameObject:
   - component: {fileID: 1577840433}
   m_Layer: 0
   m_Name: Book_4
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -74852,7 +76280,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 6b9349f30c815a84dbf2c9f8404764ba, type: 2}
+  bookData: {fileID: 11400000, guid: 6b9349f30c815a84dbf2c9f8404764ba, type: 2}
 --- !u!1 &1579309276
 GameObject:
   m_ObjectHideFlags: 0
@@ -74869,7 +76297,7 @@ GameObject:
   - component: {fileID: 1579309282}
   m_Layer: 0
   m_Name: OrdinaryBook36 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -75205,7 +76633,7 @@ GameObject:
   - component: {fileID: 1592650151}
   m_Layer: 0
   m_Name: Book_3
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -75417,7 +76845,141 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 45142d59b75701b46b4e7c54abce5d0d, type: 2}
+  bookData: {fileID: 11400000, guid: 45142d59b75701b46b4e7c54abce5d0d, type: 2}
+--- !u!1 &1592848465
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1592848466}
+  - component: {fileID: 1592848468}
+  - component: {fileID: 1592848467}
+  m_Layer: 5
+  m_Name: Mission
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1592848466
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592848465}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1058902565}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: -279.496, y: 499}
+  m_SizeDelta: {x: 345.887, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1592848467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592848465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Mission Keywords:'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -7.165436, y: 0, z: -2.0062256, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1592848468
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592848465}
+  m_CullTransparentMesh: 1
 --- !u!1001 &1602913235
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75535,7 +77097,16 @@ PrefabInstance:
     - {fileID: 5427324476931727389, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
     - {fileID: 3391533100142148743, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
     - {fileID: -4073587459350586152, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1388133491}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 750574093}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1165211872}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: -7493932988508168859, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
       insertIndex: -1
@@ -75543,9 +77114,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -2992312793056085824, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3452176}
-    - targetCorrespondingSourceObject: {fileID: -7710054203142192138, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 442512782}
     - targetCorrespondingSourceObject: {fileID: -2963124085601906534, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1793655320}
@@ -75603,7 +77171,7 @@ GameObject:
   - component: {fileID: 1603987332}
   m_Layer: 0
   m_Name: Book_14
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -75885,7 +77453,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 05911c5e402e1cf42b3d622548e65464, type: 2}
+  bookData: {fileID: 11400000, guid: 05911c5e402e1cf42b3d622548e65464, type: 2}
 --- !u!1 &1614555085
 GameObject:
   m_ObjectHideFlags: 0
@@ -75902,7 +77470,7 @@ GameObject:
   - component: {fileID: 1614555091}
   m_Layer: 0
   m_Name: OrdinaryBook26 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -76271,7 +77839,7 @@ GameObject:
   - component: {fileID: 1617269987}
   m_Layer: 0
   m_Name: OrdinaryBook31 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -76558,7 +78126,7 @@ GameObject:
   - component: {fileID: 1631030138}
   m_Layer: 0
   m_Name: Book_31
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -76840,7 +78408,90 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 56d3526f0f1e525499287553c678d011, type: 2}
+  bookData: {fileID: 11400000, guid: 56d3526f0f1e525499287553c678d011, type: 2}
+--- !u!1001 &1632865334
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1069463868}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.049911484
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.087706
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6896736
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.72412044
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -92.791
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_Name
+      value: ElderlyMan
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: c7f3b995fc184654c8f2a94b592b8fbd, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 912208208}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 912208207}
+  m_SourcePrefab: {fileID: 100100000, guid: 265843c101fc6924b8f21d744e5bff0f, type: 3}
 --- !u!1 &1642901496
 GameObject:
   m_ObjectHideFlags: 0
@@ -76857,7 +78508,7 @@ GameObject:
   - component: {fileID: 1642901502}
   m_Layer: 0
   m_Name: OrdinaryBook64 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -77143,7 +78794,7 @@ GameObject:
   - component: {fileID: 1645517078}
   m_Layer: 0
   m_Name: OrdinaryBook40 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -77413,6 +79064,82 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &1651066526
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1651066527}
+  - component: {fileID: 1651066529}
+  - component: {fileID: 1651066528}
+  m_Layer: 5
+  m_Name: CenterNoticePanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1651066527
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651066526}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 225013906}
+  m_Father: {fileID: 2018681367}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1651066528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651066526}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1651066529
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651066526}
+  m_CullTransparentMesh: 1
 --- !u!1 &1670323591
 GameObject:
   m_ObjectHideFlags: 0
@@ -77423,7 +79150,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1670323592}
   m_Layer: 0
-  m_Name: test
+  m_Name: NPC_Controll
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -77442,9 +79169,12 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1381108758}
   - {fileID: 762495713}
+  - {fileID: 1381108758}
   - {fileID: 1923613946}
+  - {fileID: 924273550}
+  - {fileID: 351197985}
+  - {fileID: 1480593827}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1676161724
@@ -77463,7 +79193,7 @@ GameObject:
   - component: {fileID: 1676161730}
   m_Layer: 0
   m_Name: OrdinaryBook39 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -77749,7 +79479,7 @@ GameObject:
   - component: {fileID: 1678779200}
   m_Layer: 0
   m_Name: OrdinaryBook39 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -78045,6 +79775,86 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.7896329, y: 0.105017684, z: 0.029791124}
   m_Center: {x: -0.7382421, y: -3.7450833, z: 1.7411184}
+--- !u!1 &1679745033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1679745034}
+  - component: {fileID: 1679745036}
+  - component: {fileID: 1679745035}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1679745034
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1679745033}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1058902565}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: 502}
+  m_SizeDelta: {x: 1000, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1679745035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1679745033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.48235294}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1679745036
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1679745033}
+  m_CullTransparentMesh: 1
+--- !u!4 &1681001041 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ca84adbd9ccab4c7a97eef737684d630, type: 3}
+  m_PrefabInstance: {fileID: 1602913235}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1686730095
 GameObject:
   m_ObjectHideFlags: 0
@@ -78061,7 +79871,7 @@ GameObject:
   - component: {fileID: 1686730101}
   m_Layer: 0
   m_Name: OrdinaryBook2 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -78347,7 +80157,7 @@ GameObject:
   - component: {fileID: 1707650673}
   m_Layer: 0
   m_Name: OrdinaryBook40 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -78633,7 +80443,7 @@ GameObject:
   - component: {fileID: 1707785404}
   m_Layer: 0
   m_Name: OrdinaryBook22 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -78919,7 +80729,7 @@ GameObject:
   - component: {fileID: 1708120069}
   m_Layer: 0
   m_Name: OrdinaryBook56 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -79205,7 +81015,7 @@ GameObject:
   - component: {fileID: 1709753521}
   m_Layer: 0
   m_Name: OrdinaryBook47 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -79491,7 +81301,7 @@ GameObject:
   - component: {fileID: 1709931663}
   m_Layer: 0
   m_Name: roadside_picnic_novel_fbx (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -79804,7 +81614,7 @@ GameObject:
   - component: {fileID: 1712242748}
   m_Layer: 0
   m_Name: Book_33
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -80086,7 +81896,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 2a51d571db1ac6a458dac06ae85d1abf, type: 2}
+  bookData: {fileID: 11400000, guid: 2a51d571db1ac6a458dac06ae85d1abf, type: 2}
 --- !u!1 &1712639975
 GameObject:
   m_ObjectHideFlags: 0
@@ -80103,7 +81913,7 @@ GameObject:
   - component: {fileID: 1712639981}
   m_Layer: 0
   m_Name: OrdinaryBook22 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -80389,7 +82199,7 @@ GameObject:
   - component: {fileID: 1715555264}
   m_Layer: 0
   m_Name: OrdinaryBook32 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -80879,7 +82689,7 @@ GameObject:
   - component: {fileID: 1736369385}
   m_Layer: 0
   m_Name: OrdinaryBook27 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81189,7 +82999,7 @@ GameObject:
   - component: {fileID: 1741359045}
   m_Layer: 0
   m_Name: Book_30
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81402,7 +83212,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: ad6cc90a14f31414094498a662edc953, type: 2}
+  bookData: {fileID: 11400000, guid: ad6cc90a14f31414094498a662edc953, type: 2}
 --- !u!1 &1743675795
 GameObject:
   m_ObjectHideFlags: 0
@@ -81420,7 +83230,7 @@ GameObject:
   - component: {fileID: 1743675802}
   m_Layer: 0
   m_Name: Book_8
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81702,7 +83512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: f58a3e8d7a1db19439da6bdf007d59c0, type: 2}
+  bookData: {fileID: 11400000, guid: f58a3e8d7a1db19439da6bdf007d59c0, type: 2}
 --- !u!1 &1753733022 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5333346083107480425, guid: b5287b16f7a41804786fcb51235b5b0f, type: 3}
@@ -81745,7 +83555,7 @@ GameObject:
   - component: {fileID: 1754006416}
   m_Layer: 0
   m_Name: OrdinaryBook31 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -82031,7 +83841,7 @@ GameObject:
   - component: {fileID: 1756377065}
   m_Layer: 0
   m_Name: OrdinaryBook36 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -82317,7 +84127,7 @@ GameObject:
   - component: {fileID: 1767701117}
   m_Layer: 0
   m_Name: OrdinaryBook25 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -82603,7 +84413,7 @@ GameObject:
   - component: {fileID: 1770244690}
   m_Layer: 0
   m_Name: OrdinaryBook20 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -82915,7 +84725,7 @@ GameObject:
   - component: {fileID: 1775863247}
   m_Layer: 0
   m_Name: OrdinaryBook24 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -83201,7 +85011,7 @@ GameObject:
   - component: {fileID: 1780849824}
   m_Layer: 0
   m_Name: OrdinaryBook28 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -83484,7 +85294,7 @@ GameObject:
   - component: {fileID: 1784548260}
   m_Layer: 0
   m_Name: OrdinaryBook0 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -83701,7 +85511,7 @@ GameObject:
   - component: {fileID: 1787726816}
   m_Layer: 0
   m_Name: OrdinaryBook2 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84039,7 +85849,7 @@ GameObject:
   - component: {fileID: 1797893984}
   m_Layer: 0
   m_Name: OrdinaryBook44 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84323,7 +86133,7 @@ GameObject:
   - component: {fileID: 1801193318}
   m_Layer: 0
   m_Name: Book_27
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84536,7 +86346,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 92871be8bf646d147b3532785badef22, type: 2}
+  bookData: {fileID: 11400000, guid: 92871be8bf646d147b3532785badef22, type: 2}
 --- !u!1 &1806177241
 GameObject:
   m_ObjectHideFlags: 0
@@ -84551,7 +86361,7 @@ GameObject:
   - component: {fileID: 1806177245}
   m_Layer: 0
   m_Name: Book_26
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84764,7 +86574,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 570f451dfad66544185bbe5bab5b1e35, type: 2}
+  bookData: {fileID: 11400000, guid: 570f451dfad66544185bbe5bab5b1e35, type: 2}
 --- !u!1 &1817237910
 GameObject:
   m_ObjectHideFlags: 0
@@ -84779,7 +86589,7 @@ GameObject:
   - component: {fileID: 1817237914}
   m_Layer: 0
   m_Name: Book_22
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84992,7 +86802,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 08c56c6e1dc598d4397af2cccc9ed4f7, type: 2}
+  bookData: {fileID: 11400000, guid: 08c56c6e1dc598d4397af2cccc9ed4f7, type: 2}
 --- !u!1 &1818055797
 GameObject:
   m_ObjectHideFlags: 0
@@ -85114,7 +86924,7 @@ GameObject:
   - component: {fileID: 1822334743}
   m_Layer: 0
   m_Name: OrdinaryBook18 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -85384,6 +87194,215 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &1822475861
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1822475862}
+  - component: {fileID: 1822475864}
+  - component: {fileID: 1822475863}
+  m_Layer: 5
+  m_Name: Keywords
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1822475862
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822475861}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1058902565}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 186.97, y: 498}
+  m_SizeDelta: {x: 587.05, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1822475863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822475861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: none
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1822475864
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822475861}
+  m_CullTransparentMesh: 1
+--- !u!1 &1823215838
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1823215839}
+  - component: {fileID: 1823215841}
+  - component: {fileID: 1823215840}
+  m_Layer: 5
+  m_Name: backColor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1823215839
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823215838}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1923613946}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1823215840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823215838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.40784314}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1823215841
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823215838}
+  m_CullTransparentMesh: 1
 --- !u!1 &1829863687
 GameObject:
   m_ObjectHideFlags: 0
@@ -85400,7 +87419,7 @@ GameObject:
   - component: {fileID: 1829863693}
   m_Layer: 0
   m_Name: OrdinaryBook41 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -85895,7 +87914,7 @@ GameObject:
   - component: {fileID: 1874192838}
   m_Layer: 0
   m_Name: OrdinaryBook63 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -86286,7 +88305,7 @@ GameObject:
   - component: {fileID: 1912479833}
   m_Layer: 0
   m_Name: OrdinaryBook13
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -86572,7 +88591,7 @@ GameObject:
   - component: {fileID: 1912901557}
   m_Layer: 0
   m_Name: OrdinaryBook19 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -86884,7 +88903,7 @@ GameObject:
   - component: {fileID: 1916499748}
   m_Layer: 0
   m_Name: OrdinaryBook16 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -87167,7 +89186,7 @@ GameObject:
   - component: {fileID: 1923613948}
   - component: {fileID: 1923613947}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: DialoguePanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -87180,19 +89199,20 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1923613945}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 5.895}
+  m_LocalScale: {x: 0.001, y: 0.001, z: 0.001}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1823215839}
   - {fileID: 2108088681}
   m_Father: {fileID: 1670323592}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -8.359, y: 0.44}
+  m_SizeDelta: {x: 1000, y: 300}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1923613947
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87232,7 +89252,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
+  m_PresetInfoIsWorld: 1
 --- !u!223 &1923613949
 Canvas:
   m_ObjectHideFlags: 0
@@ -87242,7 +89262,7 @@ Canvas:
   m_GameObject: {fileID: 1923613945}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
+  m_RenderMode: 2
   m_Camera: {fileID: 0}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -87272,7 +89292,7 @@ GameObject:
   - component: {fileID: 1926383234}
   m_Layer: 0
   m_Name: OrdinaryBook50 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -87558,7 +89578,7 @@ GameObject:
   - component: {fileID: 1931846330}
   m_Layer: 0
   m_Name: OrdinaryBook17 (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -88189,7 +90209,7 @@ GameObject:
   - component: {fileID: 1960956966}
   m_Layer: 0
   m_Name: OrdinaryBook34 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -88475,7 +90495,7 @@ GameObject:
   - component: {fileID: 1969771397}
   m_Layer: 0
   m_Name: OrdinaryBook25 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -88866,7 +90886,7 @@ GameObject:
   - component: {fileID: 1992248632}
   m_Layer: 0
   m_Name: OrdinaryBook10 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -89152,7 +91172,7 @@ GameObject:
   - component: {fileID: 1993641436}
   m_Layer: 0
   m_Name: OrdinaryBook21 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -89438,7 +91458,7 @@ GameObject:
   - component: {fileID: 1994878316}
   m_Layer: 0
   m_Name: OrdinaryBook13 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -89724,7 +91744,7 @@ GameObject:
   - component: {fileID: 2004793624}
   m_Layer: 0
   m_Name: OrdinaryBook11 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -90010,7 +92030,7 @@ GameObject:
   - component: {fileID: 2008141552}
   m_Layer: 0
   m_Name: OrdinaryBook57 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -90322,7 +92342,7 @@ GameObject:
   - component: {fileID: 2011632607}
   m_Layer: 0
   m_Name: OrdinaryBook7 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -90592,6 +92612,109 @@ MonoBehaviour:
   m_StartingSingleGrabTransformers: []
   m_StartingMultipleGrabTransformers: []
   m_AddDefaultGrabTransformers: 1
+--- !u!1 &2018681363
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2018681367}
+  - component: {fileID: 2018681366}
+  - component: {fileID: 2018681365}
+  - component: {fileID: 2018681364}
+  m_Layer: 5
+  m_Name: UICanvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2018681364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018681363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &2018681365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018681363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &2018681366
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018681363}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &2018681367
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018681363}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1058902565}
+  - {fileID: 1651066527}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!1 &2018839279
 GameObject:
   m_ObjectHideFlags: 0
@@ -90691,7 +92814,7 @@ GameObject:
   - component: {fileID: 2023253847}
   m_Layer: 0
   m_Name: OrdinaryBook3 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -90977,7 +93100,7 @@ GameObject:
   - component: {fileID: 2028119340}
   m_Layer: 0
   m_Name: OrdinaryBook1 (5)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -91717,7 +93840,7 @@ GameObject:
   - component: {fileID: 2035880401}
   m_Layer: 0
   m_Name: OrdinaryBook33 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -92003,7 +94126,7 @@ GameObject:
   - component: {fileID: 2048425954}
   m_Layer: 0
   m_Name: OrdinaryBook30 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -92289,7 +94412,7 @@ GameObject:
   - component: {fileID: 2055689104}
   m_Layer: 0
   m_Name: OrdinaryBook44 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -92601,7 +94724,7 @@ GameObject:
   - component: {fileID: 2069015706}
   m_Layer: 0
   m_Name: OrdinaryBook8 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -92885,7 +95008,7 @@ GameObject:
   - component: {fileID: 2071475868}
   m_Layer: 0
   m_Name: Book_18
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -93098,7 +95221,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: ea919bf05de271f49b3c895e646dec6d, type: 2}
+  bookData: {fileID: 11400000, guid: ea919bf05de271f49b3c895e646dec6d, type: 2}
 --- !u!1 &2075985610
 GameObject:
   m_ObjectHideFlags: 0
@@ -93115,7 +95238,7 @@ GameObject:
   - component: {fileID: 2075985616}
   m_Layer: 0
   m_Name: OrdinaryBook6 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -93615,7 +95738,7 @@ GameObject:
   - component: {fileID: 2101271064}
   m_Layer: 0
   m_Name: OrdinaryBook47 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -93899,7 +96022,7 @@ GameObject:
   - component: {fileID: 2102646189}
   m_Layer: 0
   m_Name: Book_20
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -94112,7 +96235,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: ceb6f37c4859af34d9268ecfe347b4ba, type: 2}
+  bookData: {fileID: 11400000, guid: ceb6f37c4859af34d9268ecfe347b4ba, type: 2}
 --- !u!1 &2108088680
 GameObject:
   m_ObjectHideFlags: 0
@@ -94125,7 +96248,7 @@ GameObject:
   - component: {fileID: 2108088683}
   - component: {fileID: 2108088682}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: DialogueText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -94179,8 +96302,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -94204,8 +96327,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
@@ -94233,7 +96356,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -368.49762, y: -83.20802, z: -354.02954, w: -84.6424}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -94289,7 +96412,7 @@ GameObject:
   - component: {fileID: 2114845072}
   m_Layer: 0
   m_Name: OrdinaryBook24 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -94575,7 +96698,7 @@ GameObject:
   - component: {fileID: 2115540339}
   m_Layer: 0
   m_Name: OrdinaryBook17 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -94861,7 +96984,7 @@ GameObject:
   - component: {fileID: 2115988177}
   m_Layer: 0
   m_Name: OrdinaryBook58 (3)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -95148,7 +97271,7 @@ GameObject:
   - component: {fileID: 2126458566}
   m_Layer: 0
   m_Name: Book_39
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -95430,7 +97553,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: d368b2770f903ee4e97737309a8c5af8, type: 2}
+  bookData: {fileID: 11400000, guid: d368b2770f903ee4e97737309a8c5af8, type: 2}
 --- !u!1 &2127025520
 GameObject:
   m_ObjectHideFlags: 0
@@ -95447,7 +97570,7 @@ GameObject:
   - component: {fileID: 2127025526}
   m_Layer: 0
   m_Name: OrdinaryBook12 (2)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -95733,7 +97856,7 @@ GameObject:
   - component: {fileID: 2135331997}
   m_Layer: 0
   m_Name: OrdinaryBook16 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -96019,7 +98142,7 @@ GameObject:
   - component: {fileID: 2136729648}
   m_Layer: 0
   m_Name: OrdinaryBook18 (4)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -96388,7 +98511,7 @@ GameObject:
   - component: {fileID: 2146590876}
   m_Layer: 0
   m_Name: LowPoly (1)
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -96739,7 +98862,7 @@ GameObject:
   - component: {fileID: 75108290377803446}
   m_Layer: 0
   m_Name: OrdinaryBook51
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -96991,7 +99114,7 @@ GameObject:
   - component: {fileID: 219057051928347004}
   m_Layer: 0
   m_Name: OrdinaryBook58
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -97292,7 +99415,7 @@ GameObject:
   - component: {fileID: 367388432671336726}
   m_Layer: 0
   m_Name: OrdinaryBook33
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -97613,7 +99736,7 @@ GameObject:
   - component: {fileID: 440168805892955255}
   m_Layer: 0
   m_Name: OrdinaryBook17
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -97914,7 +100037,7 @@ GameObject:
   - component: {fileID: 613076669292243451}
   m_Layer: 0
   m_Name: OrdinaryBook63
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -98200,7 +100323,7 @@ GameObject:
   - component: {fileID: 682754451750952267}
   m_Layer: 0
   m_Name: OrdinaryBook61
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -98486,7 +100609,7 @@ GameObject:
   - component: {fileID: 705216847425073214}
   m_Layer: 0
   m_Name: OrdinaryBook6
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -98715,7 +100838,7 @@ GameObject:
   - component: {fileID: 773237764722413910}
   m_Layer: 0
   m_Name: OrdinaryBook12
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -99016,7 +101139,7 @@ GameObject:
   - component: {fileID: 965617299266271115}
   m_Layer: 0
   m_Name: OrdinaryBook31
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -99302,7 +101425,7 @@ GameObject:
   - component: {fileID: 1079457634894322661}
   m_Layer: 0
   m_Name: OrdinaryBook66
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -99638,7 +101761,7 @@ GameObject:
   - component: {fileID: 1167709524973819707}
   m_Layer: 0
   m_Name: OrdinaryBook59
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -99874,7 +101997,7 @@ GameObject:
   - component: {fileID: 1260314418495653007}
   m_Layer: 0
   m_Name: OrdinaryBook52
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -100145,7 +102268,7 @@ GameObject:
   - component: {fileID: 1342512605342812583}
   m_Layer: 0
   m_Name: OrdinaryBook20
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -100496,7 +102619,7 @@ GameObject:
   - component: {fileID: 1367497070263806978}
   m_Layer: 0
   m_Name: OrdinaryBook3
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -100782,7 +102905,7 @@ GameObject:
   - component: {fileID: 1474441135848267430}
   m_Layer: 0
   m_Name: OrdinaryBook53
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -101068,7 +103191,7 @@ GameObject:
   - component: {fileID: 1533387023994679776}
   m_Layer: 0
   m_Name: OrdinaryBook64
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -101289,7 +103412,7 @@ GameObject:
   - component: {fileID: 1567034221144976732}
   m_Layer: 0
   m_Name: OrdinaryBook30
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -101640,7 +103763,7 @@ GameObject:
   - component: {fileID: 1598814856329704339}
   m_Layer: 0
   m_Name: OrdinaryBook13
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -101876,7 +103999,7 @@ GameObject:
   - component: {fileID: 1646319071315889885}
   m_Layer: 0
   m_Name: OrdinaryBook35
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -102227,7 +104350,7 @@ GameObject:
   - component: {fileID: 1879928953300589711}
   m_Layer: 0
   m_Name: OrdinaryBook21
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -102498,7 +104621,7 @@ GameObject:
   - component: {fileID: 1941430765975660945}
   m_Layer: 0
   m_Name: OrdinaryBook16
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -102749,7 +104872,7 @@ GameObject:
   - component: {fileID: 1966588803891530561}
   m_Layer: 0
   m_Name: OrdinaryBook38
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -103035,7 +105158,7 @@ GameObject:
   - component: {fileID: 2014981645885808684}
   m_Layer: 0
   m_Name: OrdinaryBook23
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -103356,7 +105479,7 @@ GameObject:
   - component: {fileID: 2088932647445076118}
   m_Layer: 0
   m_Name: OrdinaryBook47
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -103593,7 +105716,7 @@ GameObject:
   - component: {fileID: 8094467698577981238}
   m_Layer: 0
   m_Name: Book_2
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -103679,7 +105802,7 @@ GameObject:
   - component: {fileID: 2217746638224871588}
   m_Layer: 0
   m_Name: OrdinaryBook60
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -103965,7 +106088,7 @@ GameObject:
   - component: {fileID: 2241995005562226667}
   m_Layer: 0
   m_Name: OrdinaryBook40
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -104259,7 +106382,7 @@ GameObject:
   - component: {fileID: 2478819664469492303}
   m_Layer: 0
   m_Name: OrdinaryBook26
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -104530,7 +106653,7 @@ GameObject:
   - component: {fileID: 2528621804226755335}
   m_Layer: 0
   m_Name: OrdinaryBook32
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -104831,7 +106954,7 @@ GameObject:
   - component: {fileID: 2641584489678484938}
   m_Layer: 0
   m_Name: OrdinaryBook2
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -105151,7 +107274,7 @@ GameObject:
   - component: {fileID: 2795324111989350327}
   m_Layer: 0
   m_Name: OrdinaryBook22
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -105422,7 +107545,7 @@ GameObject:
   - component: {fileID: 2813212657819181512}
   m_Layer: 0
   m_Name: OrdinaryBook34
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -105800,7 +107923,7 @@ GameObject:
   - component: {fileID: 3004196574679799792}
   m_Layer: 0
   m_Name: OrdinaryBook48
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -106078,7 +108201,7 @@ GameObject:
   - component: {fileID: 3422239450644322863}
   m_Layer: 0
   m_Name: OrdinaryBook14
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -106394,7 +108517,7 @@ GameObject:
   - component: {fileID: 3906288869535863606}
   m_Layer: 0
   m_Name: OrdinaryBook19
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -106665,7 +108788,7 @@ GameObject:
   - component: {fileID: 3922880174076081695}
   m_Layer: 0
   m_Name: OrdinaryBook42
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -106951,7 +109074,7 @@ GameObject:
   - component: {fileID: 4455839990873556886}
   m_Layer: 0
   m_Name: LowPoly
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -107037,7 +109160,7 @@ GameObject:
   - component: {fileID: 4160274967343621260}
   m_Layer: 0
   m_Name: OrdinaryBook67
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -107473,7 +109596,7 @@ GameObject:
   - component: {fileID: 4522753805203571679}
   m_Layer: 0
   m_Name: roadside_picnic_novel_fbx
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -107761,7 +109884,7 @@ GameObject:
   - component: {fileID: 4744700034369755203}
   m_Layer: 0
   m_Name: OrdinaryBook57
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -108012,7 +110135,7 @@ GameObject:
   - component: {fileID: 4919784401740460869}
   m_Layer: 0
   m_Name: OrdinaryBook44
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -108333,7 +110456,7 @@ GameObject:
   - component: {fileID: 5093362478556134539}
   m_Layer: 0
   m_Name: OrdinaryBook25
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -108569,7 +110692,7 @@ GameObject:
   - component: {fileID: 5113528690759254355}
   m_Layer: 0
   m_Name: OrdinaryBook27
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -108852,7 +110975,7 @@ GameObject:
   - component: {fileID: 5454703317535500874}
   m_Layer: 0
   m_Name: OrdinaryBook0
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -109102,7 +111225,7 @@ GameObject:
   - component: {fileID: 5487924456174453358}
   m_Layer: 0
   m_Name: OrdinaryBook43
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -109388,7 +111511,7 @@ GameObject:
   - component: {fileID: 5602188240678252453}
   m_Layer: 0
   m_Name: OrdinaryBook54
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -109639,7 +111762,7 @@ GameObject:
   - component: {fileID: 5605858735792873090}
   m_Layer: 0
   m_Name: OrdinaryBook7
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -109975,7 +112098,7 @@ GameObject:
   - component: {fileID: 5783022965757439871}
   m_Layer: 0
   m_Name: OrdinaryBook29
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -110196,7 +112319,7 @@ GameObject:
   - component: {fileID: 5825757007733424251}
   m_Layer: 0
   m_Name: OrdinaryBook10
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -110482,7 +112605,7 @@ GameObject:
   - component: {fileID: 5925044855061929036}
   m_Layer: 0
   m_Name: OrdinaryBook49
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -110818,7 +112941,7 @@ GameObject:
   - component: {fileID: 5992171349969576613}
   m_Layer: 0
   m_Name: OrdinaryBook62
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -111119,7 +113242,7 @@ GameObject:
   - component: {fileID: 6091763356437279312}
   m_Layer: 0
   m_Name: OrdinaryBook55
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -111355,7 +113478,7 @@ GameObject:
   - component: {fileID: 6832924438792374551}
   m_Layer: 0
   m_Name: Old_Book_wldocam_High
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -111376,7 +113499,7 @@ GameObject:
   - component: {fileID: 6262252616059425385}
   m_Layer: 0
   m_Name: OrdinaryBook39
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -111809,7 +113932,7 @@ GameObject:
   - component: {fileID: 6683482158309658981}
   m_Layer: 0
   m_Name: OrdinaryBook15
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -112095,7 +114218,7 @@ GameObject:
   - component: {fileID: 6688144269648062605}
   m_Layer: 0
   m_Name: OrdinaryBook65
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -112526,7 +114649,7 @@ GameObject:
   - component: {fileID: 6872327459320979231}
   m_Layer: 0
   m_Name: OrdinaryBook41
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -112812,7 +114935,7 @@ GameObject:
   - component: {fileID: 7030562991476781558}
   m_Layer: 0
   m_Name: OrdinaryBook45
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -113148,7 +115271,7 @@ GameObject:
   - component: {fileID: 7596981068964271504}
   m_Layer: 0
   m_Name: OrdinaryBook50
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -113434,7 +115557,7 @@ GameObject:
   - component: {fileID: 7877808882162803209}
   m_Layer: 0
   m_Name: OrdinaryBook37
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -113735,7 +115858,7 @@ GameObject:
   - component: {fileID: 7906668748029200890}
   m_Layer: 0
   m_Name: OrdinaryBook8
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -114029,7 +116152,7 @@ GameObject:
   - component: {fileID: 8048947748163997732}
   m_Layer: 0
   m_Name: OrdinaryBook9
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -114511,7 +116634,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15ed8978f1b82444fbc215bc80e690e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 1ac52ab12edb71945b801ef97cd21414, type: 2}
+  bookData: {fileID: 11400000, guid: 1ac52ab12edb71945b801ef97cd21414, type: 2}
 --- !u!1 &8148030148828185876
 GameObject:
   m_ObjectHideFlags: 0
@@ -114528,7 +116651,7 @@ GameObject:
   - component: {fileID: 8148030148830125016}
   m_Layer: 0
   m_Name: OrdinaryBook1
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -114829,7 +116952,7 @@ GameObject:
   - component: {fileID: 8279116133449393877}
   m_Layer: 0
   m_Name: OrdinaryBook4
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -115205,7 +117328,7 @@ GameObject:
   - component: {fileID: 8418797999142891294}
   m_Layer: 0
   m_Name: OrdinaryBook18
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -115426,7 +117549,7 @@ GameObject:
   - component: {fileID: 8512555435020015731}
   m_Layer: 0
   m_Name: OrdinaryBook11
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -115762,7 +117885,7 @@ GameObject:
   - component: {fileID: 8914540294883463469}
   m_Layer: 0
   m_Name: OrdinaryBook36
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -116013,7 +118136,7 @@ GameObject:
   - component: {fileID: 8963905189055917987}
   m_Layer: 0
   m_Name: OrdinaryBook5
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -116299,7 +118422,7 @@ GameObject:
   - component: {fileID: 9066246774116363113}
   m_Layer: 0
   m_Name: OrdinaryBook46
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -116620,7 +118743,7 @@ GameObject:
   - component: {fileID: 9087980603667554570}
   m_Layer: 0
   m_Name: OrdinaryBook24
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -116871,7 +118994,7 @@ GameObject:
   - component: {fileID: 9146342716571231754}
   m_Layer: 0
   m_Name: OrdinaryBook56
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -117207,7 +119330,7 @@ GameObject:
   - component: {fileID: 9219285983772399002}
   m_Layer: 0
   m_Name: OrdinaryBook28
-  m_TagString: Untagged
+  m_TagString: Book
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -117424,7 +119547,7 @@ SceneRoots:
   - {fileID: 437329968}
   - {fileID: 923939313}
   - {fileID: 2028989592}
-  - {fileID: 1358745089}
-  - {fileID: 1670323592}
   - {fileID: 667702945}
-  - {fileID: 924273549}
+  - {fileID: 2018681367}
+  - {fileID: 1670323592}
+  - {fileID: 1069463868}

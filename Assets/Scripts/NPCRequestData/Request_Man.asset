@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56bb1d0c459a7684dae35243b6e8db2d, type: 3}
+  m_Name: Request_Man
+  m_EditorClassIdentifier: 
+  requiredKeyword: method to keep awake
+  requiredBookID: 1
+  requestDialogue: Please save me! I'm about to drown in work, and my boss keeps
+    piling on new tasks nonstop, saying I'll get fired if I don't finish... I'm so
+    sleepy though, please save my job!
+  correctDialogue: Awesome! Now I have 24 hours a day to work. Thanks for saving
+    me!
+  wrongDialogue: Oh well... looks like my job is a lost cause... I guess I'll just
+    go home and get some good sleep.

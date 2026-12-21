@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Woman_Override
+  m_Controller: {fileID: 9100000, guid: b17ad325a715e4643865bb25734c6f38, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6210f5b2d0ebf124db05176cff26f543, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: f834b06f89524684dba2dadb55b18562, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 8005aa8fe3de28841b28c3ab5b9c8f73, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: e027decce165d5e419211b353688e2ff, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 815a20e71e33e734eaf31dabde4cc349, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 1c75a6cafe6406f4d95b52090e8e0eff, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 86ebd10bd4b6fa3439328c862ed456e3, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 032be9c1bed4347468270fad5e324a05, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 22abe0a7084b43847a63a325d81bff41, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 088dca7f3622a414aaf5b62942a41800, type: 3}

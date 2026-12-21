@@ -15,5 +15,4 @@ MonoBehaviour:
   bookID: 1
   bookTitle: "\u7761\u7720\u525D\u596A\u6CD5"
   description: "\u526F\u6A19:\u66F4\u591A\u5DE5\u4F5C!!\u66F4\u591A\u9322\u9322!!"
-  keywords:
-  - sleep
+  keywords: []

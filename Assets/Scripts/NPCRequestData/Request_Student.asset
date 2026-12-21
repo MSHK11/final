@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56bb1d0c459a7684dae35243b6e8db2d, type: 3}
+  m_Name: Request_Student
+  m_EditorClassIdentifier: 
+  requiredKeyword: budget
+  requiredBookID: 23
+  requestDialogue: Save me, I've already eaten toast crusts for five days straight
+    this week, and I don't even dare add boba to my milk tea... what should I do?
+  correctDialogue: "That's the one! And because I borrowed it, I even saved money
+    on buying the book\u2014I'm so smart!"
+  wrongDialogue: "Doesn't look like this one's gonna save me any money? Right now
+    I have to split every dime in two just to spend it\u2014I can't afford to waste
+    effort on a detour..."

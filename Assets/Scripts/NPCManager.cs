@@ -1,97 +1,420 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 
+public enum NPCMode
+{
+    FixedPairShuffledOrder,
+    RandomAnyRequest
+}
+
+[System.Serializable]
+public class NPCEntry
+{
+    public string label;
+    public Animator npcAnimator;
+    public NPCRequestData request;
+}
+
 public class NPCManager : MonoBehaviour
 {
-    [Header("NPC 題庫與介面")]
+    [Header("開場與結尾畫面設定")]
+    public GameObject centerNoticePanel;
+    public TextMeshProUGUI centerNoticeText;
+    public float introDisplayDuration = 3.0f;
+    private int successCount = 0;
+    private int totalCustomers = 5;
+
+    [Header("模式切換")]
+    public NPCMode mode = NPCMode.FixedPairShuffledOrder;
+
+    [Header("固定NPC配對（只隨機順序）")]
+    public NPCEntry[] npcEntries;
+
+    [Header("單一NPC隨機抽題")]
     public NPCRequestData[] allRequests;
-    public TextMeshProUGUI dialogueText;
     public Animator npcAnimator;
 
-    [Header("走動設定 (可選)")]
-    public Transform counterSpot; // 櫃台前要站的位置
+    [Header("共用介面")]
+    public GameObject dialoguePanel;
+    public TextMeshProUGUI dialogueText;
+    public TextMeshProUGUI missionText;
+
+    [Header("打字機與互動距離設定")]
+    public float typingSpeed = 0.05f;
+    public float talkTriggerDistance = 2.5f;
+
+    [Header("走動設定")]
+    public Transform spawnSpot;
+    public Transform counterSpot;
+    public Transform exitSpot;
+    public Transform playerCamera;
     public float walkSpeed = 1.5f;
 
+    private Animator activeAnimator;
     private NPCRequestData currentRequest;
-    private bool isChecking = false; // 防止玩家連續塞書導致動畫錯亂
+    private GameObject currentBookObject;
+    private bool isChecking = false;
+    private bool isWaitingForBook = false;
+
+    private List<NPCEntry> shuffledQueue = new List<NPCEntry>();
+    private int currentQueueIndex = 0;
 
     void Start()
     {
+        successCount = 0;
+
+        if (mode == NPCMode.FixedPairShuffledOrder && npcEntries != null)
+        {
+            totalCustomers = npcEntries.Length;
+            foreach (var entry in npcEntries)
+            {
+                if (entry.npcAnimator != null)
+                    entry.npcAnimator.gameObject.SetActive(false);
+            }
+            ShuffleEntries();
+        }
+        else
+        {
+            totalCustomers = 5;
+        }
+
+        StartCoroutine(GameStartRoutine());
+    }
+
+    IEnumerator GameStartRoutine()
+    {
+        if (centerNoticePanel != null) centerNoticePanel.SetActive(true);
+        if (centerNoticeText != null)
+            centerNoticeText.text = $"Today's Mission:\nServe {totalCustomers} customers!";
+
+        yield return new WaitForSeconds(introDisplayDuration);
+
+        if (centerNoticePanel != null) centerNoticePanel.SetActive(false);
+
         StartCoroutine(NPCArriveRoutine());
     }
 
-    // 1. NPC 走來 ➔ 提需求
+    private void ShuffleEntries()
+    {
+        shuffledQueue.Clear();
+        if (npcEntries == null || npcEntries.Length == 0) return;
+
+        shuffledQueue.AddRange(npcEntries);
+        for (int i = 0; i < shuffledQueue.Count; i++)
+        {
+            int randIndex = Random.Range(i, shuffledQueue.Count);
+            var temp = shuffledQueue[i];
+            shuffledQueue[i] = shuffledQueue[randIndex];
+            shuffledQueue[randIndex] = temp;
+        }
+        currentQueueIndex = 0;
+    }
+
     IEnumerator NPCArriveRoutine()
     {
-        if (allRequests.Length == 0) yield break;
+        isWaitingForBook = false;
 
-        // 隨機抽題
-        currentRequest = allRequests[Random.Range(0, allRequests.Length)];
-
-        // 如果有設定櫃台目標點，就慢慢走過去
-        if (counterSpot != null && npcAnimator != null)
+        if (mode == NPCMode.FixedPairShuffledOrder)
         {
-            dialogueText.text = ""; // 走路時先不顯示文字
-            while (Vector3.Distance(npcAnimator.transform.position, counterSpot.position) > 0.05f)
+            if (shuffledQueue.Count == 0) yield break;
+
+            // 全部 NPC 都完成後顯示結尾結算畫面，不再重複循環
+            if (currentQueueIndex >= shuffledQueue.Count)
             {
-                npcAnimator.transform.position = Vector3.MoveTowards(
-                    npcAnimator.transform.position,
-                    counterSpot.position,
-                    walkSpeed * Time.deltaTime
-                );
+                if (dialoguePanel != null) dialoguePanel.SetActive(false);
+                if (missionText != null) missionText.text = "none";
+
+                if (centerNoticePanel != null) centerNoticePanel.SetActive(true);
+                if (centerNoticeText != null)
+                    centerNoticeText.text = $"End of the day!\nSuccessfully served {successCount}/{totalCustomers} customers!";
+
+                yield break;
+            }
+
+            NPCEntry nextEntry = shuffledQueue[currentQueueIndex];
+            currentQueueIndex++;
+
+            activeAnimator = nextEntry.npcAnimator;
+            currentRequest = nextEntry.request;
+
+            if (activeAnimator != null)
+            {
+                if (spawnSpot != null)
+                    activeAnimator.transform.position = spawnSpot.position;
+
+                activeAnimator.gameObject.SetActive(true);
+            }
+        }
+        else
+        {
+            if (allRequests == null || allRequests.Length == 0) yield break;
+            activeAnimator = npcAnimator;
+            currentRequest = allRequests[Random.Range(0, allRequests.Length)];
+        }
+
+        if (currentRequest == null) yield break;
+
+        if (dialoguePanel != null) dialoguePanel.SetActive(false);
+        if (dialogueText != null) dialogueText.text = "";
+        if (missionText != null) missionText.text = "none";
+
+        // 走到櫃台
+        if (counterSpot != null && activeAnimator != null)
+        {
+            activeAnimator.SetBool("isWalking", true);
+
+            Vector3 npcFlat = new Vector3(activeAnimator.transform.position.x, 0, activeAnimator.transform.position.z);
+            Vector3 targetFlat = new Vector3(counterSpot.position.x, 0, counterSpot.position.z);
+
+            while (Vector3.Distance(npcFlat, targetFlat) > 0.25f)
+            {
+                MoveAndFace(counterSpot.position);
+                npcFlat = new Vector3(activeAnimator.transform.position.x, 0, activeAnimator.transform.position.z);
+                yield return null;
+            }
+
+            activeAnimator.SetBool("isWalking", false);
+        }
+
+        // 等玩家走到桌子邊才觸發對話
+        if (playerCamera != null && counterSpot != null)
+        {
+            Vector3 targetSpotFlat = new Vector3(counterSpot.position.x, 0, counterSpot.position.z);
+            while (true)
+            {
+                if (activeAnimator != null) FacePosition(playerCamera.position);
+
+                Vector3 playerFlat = new Vector3(playerCamera.position.x, 0, playerCamera.position.z);
+                if (Vector3.Distance(playerFlat, targetSpotFlat) <= talkTriggerDistance)
+                {
+                    break;
+                }
                 yield return null;
             }
         }
 
-        // 走到定位，開始說話提需求！
-        if (npcAnimator != null) npcAnimator.SetTrigger("Talk");
-        if (dialogueText != null) dialogueText.text = currentRequest.requestDialogue;
+        // 顯示對話框，並全程維持說話動畫直到打字結束
+        if (dialoguePanel != null) dialoguePanel.SetActive(true);
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", true);
+
+        yield return StartCoroutine(TypeText(currentRequest.requestDialogue));
+
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
+
+        // 說完話才更新上方關鍵字，並開始等玩家放書
+        if (missionText != null) missionText.text = currentRequest.requiredKeyword;
+        isWaitingForBook = true;
     }
 
-    // 2. 玩家放書上櫃台時由 BookSubmissionZone 呼叫
-    public void CheckBook(BookData submittedBook)
+    IEnumerator TypeText(string fullText)
     {
-        if (isChecking || currentRequest == null || submittedBook == null) return;
+        if (dialogueText == null) yield break;
+
+        dialogueText.text = "";
+        foreach (char c in fullText)
+        {
+            dialogueText.text += c;
+            yield return new WaitForSeconds(typingSpeed);
+        }
+    }
+
+    /*public void CheckBook(BookData submittedBook)
+    {
+        CheckBook(submittedBook, null);
+    }*/
+
+    // 同時傳入書本GameObject，答對時可以讓書本消失
+    public void CheckBook(BookData submittedBook, GameObject bookObject)
+    {
+        if (!isWaitingForBook || isChecking || currentRequest == null || submittedBook == null) return;
+        currentBookObject = bookObject;
         StartCoroutine(CheckBookRoutine(submittedBook));
     }
 
-    // 3. 思考 1.5 秒 ➔ 揭曉結果（開心 / 搖頭）
     IEnumerator CheckBookRoutine(BookData submittedBook)
     {
         isChecking = true;
 
-        // 先做思考動作
-        if (dialogueText != null) dialogueText.text = "嗯...讓我看看這本書...";
-        if (npcAnimator != null) npcAnimator.SetTrigger("Think");
+        if (dialoguePanel != null) dialoguePanel.SetActive(true);
+        if (activeAnimator != null) activeAnimator.SetTrigger("Think");
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", true);
+        yield return StartCoroutine(TypeText("Hmm......"));
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
 
-        yield return new WaitForSeconds(1.5f); // 思考停頓時間
+        yield return new WaitForSeconds(1.5f);
 
-        // 比對關鍵字
-        bool isMatch = false;
-        foreach (string kw in submittedBook.keywords)
-        {
-            if (kw == currentRequest.requiredKeyword)
-            {
-                isMatch = true;
-                break;
-            }
-        }
+        bool isMatch = (submittedBook.bookID == currentRequest.requiredBookID);
 
         if (isMatch)
         {
-            if (dialogueText != null) dialogueText.text = "太感謝你了！這正是我要找的書！";
-            if (npcAnimator != null) npcAnimator.SetTrigger("Thank");
-            yield return new WaitForSeconds(2.5f);
-            isChecking = false;
-            StartCoroutine(NPCArriveRoutine()); // 換下一題／下一位
+            isWaitingForBook = false;
+            successCount++; // 成功服務客人數 +1
+
+            if (activeAnimator != null) activeAnimator.SetTrigger("Thank");
+            if (missionText != null) missionText.text = "none";
+
+            string reply = string.IsNullOrEmpty(currentRequest.correctDialogue)
+                ? "Thanks!This is the book I want!"
+                : currentRequest.correctDialogue;
+
+            if (activeAnimator != null) activeAnimator.SetBool("isTalking", true);
+            yield return StartCoroutine(TypeText(reply));
+            if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
+
+            yield return new WaitForSeconds(1.5f);
+
+            // 答對後讓書本消失
+            if (currentBookObject != null)
+            {
+                currentBookObject.SetActive(false);
+                currentBookObject = null;
+            }
+
+            yield return StartCoroutine(NPCLeaveAndNextRoutine());
         }
         else
         {
-            if (dialogueText != null) dialogueText.text = "這好像不是我要找的書耶，可以再幫我看看嗎？";
-            if (npcAnimator != null) npcAnimator.SetTrigger("Wrong");
+            isWaitingForBook = false;
+            if (activeAnimator != null) activeAnimator.SetTrigger("Wrong");
+            if (missionText != null) missionText.text = "none";
+
+            string reply = string.IsNullOrEmpty(currentRequest.wrongDialogue)
+                ? "This isn't the book I want......"
+                : currentRequest.wrongDialogue;
+
+            if (activeAnimator != null) activeAnimator.SetBool("isTalking", true);
+            yield return StartCoroutine(TypeText(reply));
+            if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
+
             yield return new WaitForSeconds(1.5f);
-            isChecking = false;
+
+            yield return StartCoroutine(NPCLeaveAndNextRoutine());
+        }
+    }
+
+    public void CheckWrongDecoBook()
+    {
+        if (!isWaitingForBook || isChecking || currentRequest == null) return;
+        StartCoroutine(WrongDecoBookRoutine());
+    }
+
+    IEnumerator WrongDecoBookRoutine()
+    {
+        isChecking = true;
+        isWaitingForBook = false;
+
+        if (dialoguePanel != null) dialoguePanel.SetActive(true);
+        if (activeAnimator != null) activeAnimator.SetTrigger("Think");
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", true);
+        yield return StartCoroutine(TypeText("Hmm......"));
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
+
+        yield return new WaitForSeconds(1.2f);
+
+        if (activeAnimator != null) activeAnimator.SetTrigger("Wrong");
+        if (missionText != null) missionText.text = "none";
+
+        string reply = string.IsNullOrEmpty(currentRequest.wrongDialogue)
+            ? "This isn't the book I want......"
+            : currentRequest.wrongDialogue;
+
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", true);
+        yield return StartCoroutine(TypeText(reply));
+        if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
+
+        yield return new WaitForSeconds(1.5f);
+
+        yield return StartCoroutine(NPCLeaveAndNextRoutine());
+    }
+
+    IEnumerator NPCLeaveAndNextRoutine()
+    {
+        if (dialoguePanel != null) dialoguePanel.SetActive(false);
+
+        if (exitSpot != null && activeAnimator != null)
+        {
+            if (dialogueText != null) dialogueText.text = "";
+            activeAnimator.SetBool("isWalking", true);
+
+            yield return new WaitForSeconds(0.15f);
+
+            Vector3 npcFlat = new Vector3(activeAnimator.transform.position.x, 0, activeAnimator.transform.position.z);
+            Vector3 exitFlat = new Vector3(exitSpot.position.x, 0, exitSpot.position.z);
+
+            while (Vector3.Distance(npcFlat, exitFlat) > 0.25f)
+            {
+                MoveAndFace(exitSpot.position);
+                npcFlat = new Vector3(activeAnimator.transform.position.x, 0, activeAnimator.transform.position.z);
+                yield return null;
+            }
+
+            activeAnimator.SetBool("isWalking", false);
+            yield return new WaitForSeconds(0.5f);
+        }
+
+        if (mode == NPCMode.FixedPairShuffledOrder && activeAnimator != null)
+        {
+            activeAnimator.gameObject.SetActive(false);
+        }
+
+        isChecking = false;
+
+        // 交給 NPCArriveRoutine 判斷要換下一位，還是顯示結尾畫面
+        StartCoroutine(NPCArriveRoutine());
+    }
+
+    private void MoveAndFace(Vector3 targetPos)
+    {
+        Vector3 currentPos = activeAnimator.transform.position;
+        Vector3 toTarget = targetPos - currentPos;
+        toTarget.y = 0;
+
+        if (toTarget.sqrMagnitude < 0.01f) return;
+
+        Vector3 moveDir = toTarget.normalized;
+
+        // 從腰部高度往前射一條雷射，偵測1.0公尺內有沒有牆壁或柱子
+        Vector3 rayOrigin = currentPos + Vector3.up * 0.6f;
+        if (Physics.Raycast(rayOrigin, moveDir, 1.0f))
+        {
+            // 如果正前方有障礙物，試著往右邊繞
+            Vector3 rightDir = Vector3.Cross(Vector3.up, moveDir).normalized;
+            if (!Physics.Raycast(rayOrigin, rightDir, 1.0f))
+            {
+                moveDir = (moveDir + rightDir * 1.5f).normalized;
+            }
+            else
+            {
+                // 右邊也被擋住的話，就往左邊繞
+                moveDir = (moveDir - rightDir * 1.5f).normalized;
+            }
+        }
+
+        // 轉向移動方向並前進（維持原本的Y軸高度）
+        if (moveDir != Vector3.zero)
+        {
+            Quaternion targetRot = Quaternion.LookRotation(moveDir);
+            activeAnimator.transform.rotation = Quaternion.Slerp(
+                activeAnimator.transform.rotation,
+                targetRot,
+                Time.deltaTime * 8f
+            );
+        }
+
+        Vector3 nextPos = currentPos + moveDir * walkSpeed * Time.deltaTime;
+        nextPos.y = currentPos.y;
+        activeAnimator.transform.position = nextPos;
+    }
+
+    private void FacePosition(Vector3 targetPos)
+    {
+        Vector3 lookPos = targetPos - activeAnimator.transform.position;
+        lookPos.y = 0;
+        if (lookPos != Vector3.zero)
+        {
+            activeAnimator.transform.rotation = Quaternion.LookRotation(lookPos);
         }
     }
 }
