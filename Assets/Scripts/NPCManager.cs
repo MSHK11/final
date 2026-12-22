@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public enum NPCMode
@@ -19,12 +20,21 @@ public class NPCEntry
 
 public class NPCManager : MonoBehaviour
 {
+    [Header("開始與結束介面")]
+    public GameObject startMenuCanvas;   // 拖入 StartMenuCanvas
+    public GameObject exitButtonObj;     // 拖入結尾的 Exit 按鈕（結尾時才打開）
+
     [Header("開場與結尾畫面設定")]
     public GameObject centerNoticePanel;
     public TextMeshProUGUI centerNoticeText;
     public float introDisplayDuration = 3.0f;
     private int successCount = 0;
     private int totalCustomers = 5;
+
+    [Header("答對與答錯音效")]
+    public AudioSource sfxSource;
+    public AudioClip correctSFX;
+    public AudioClip wrongSFX;
 
     [Header("模式切換")]
     public NPCMode mode = NPCMode.FixedPairShuffledOrder;
@@ -80,7 +90,25 @@ public class NPCManager : MonoBehaviour
             totalCustomers = 5;
         }
 
+        // 先隱藏對話框、提示框與 Exit 按鈕，只顯示開始介面等玩家按 Start Game
+        if (dialoguePanel != null) dialoguePanel.SetActive(false);
+        if (centerNoticePanel != null) centerNoticePanel.SetActive(false);
+        if (exitButtonObj != null) exitButtonObj.SetActive(false);
+        if (startMenuCanvas != null) startMenuCanvas.SetActive(true);
+    }
+
+    // 給「Start Game」按鈕呼叫
+    public void OnStartGameClicked()
+    {
+        if (startMenuCanvas != null) startMenuCanvas.SetActive(false);
         StartCoroutine(GameStartRoutine());
+    }
+
+    // 給「Exit」按鈕呼叫
+    public void OnExitGameClicked()
+    {
+        Application.Quit();
+        Debug.Log("遊戲已退出（打包進 VR 後才會真的關閉）");
     }
 
     IEnumerator GameStartRoutine()
@@ -120,7 +148,7 @@ public class NPCManager : MonoBehaviour
         {
             if (shuffledQueue.Count == 0) yield break;
 
-            // 全部 NPC 都完成後顯示結尾結算畫面，不再重複循環
+            // 全部 NPC 都完成後顯示結尾結算畫面與 Exit 按鈕，不再重複循環
             if (currentQueueIndex >= shuffledQueue.Count)
             {
                 if (dialoguePanel != null) dialoguePanel.SetActive(false);
@@ -129,6 +157,8 @@ public class NPCManager : MonoBehaviour
                 if (centerNoticePanel != null) centerNoticePanel.SetActive(true);
                 if (centerNoticeText != null)
                     centerNoticeText.text = $"End of the day!\nSuccessfully served {successCount}/{totalCustomers} customers!";
+
+                if (exitButtonObj != null) exitButtonObj.SetActive(true);
 
                 yield break;
             }
@@ -220,11 +250,6 @@ public class NPCManager : MonoBehaviour
         }
     }
 
-    /*public void CheckBook(BookData submittedBook)
-    {
-        CheckBook(submittedBook, null);
-    }*/
-
     // 同時傳入書本GameObject，答對時可以讓書本消失
     public void CheckBook(BookData submittedBook, GameObject bookObject)
     {
@@ -250,7 +275,10 @@ public class NPCManager : MonoBehaviour
         if (isMatch)
         {
             isWaitingForBook = false;
-            successCount++; // 成功服務客人數 +1
+            successCount++;
+
+            if (sfxSource != null && correctSFX != null)
+                sfxSource.PlayOneShot(correctSFX);
 
             if (activeAnimator != null) activeAnimator.SetTrigger("Thank");
             if (missionText != null) missionText.text = "none";
@@ -265,7 +293,6 @@ public class NPCManager : MonoBehaviour
 
             yield return new WaitForSeconds(1.5f);
 
-            // 答對後讓書本消失
             if (currentBookObject != null)
             {
                 currentBookObject.SetActive(false);
@@ -277,6 +304,10 @@ public class NPCManager : MonoBehaviour
         else
         {
             isWaitingForBook = false;
+
+            if (sfxSource != null && wrongSFX != null)
+                sfxSource.PlayOneShot(wrongSFX);
+
             if (activeAnimator != null) activeAnimator.SetTrigger("Wrong");
             if (missionText != null) missionText.text = "none";
 
@@ -312,6 +343,9 @@ public class NPCManager : MonoBehaviour
         if (activeAnimator != null) activeAnimator.SetBool("isTalking", false);
 
         yield return new WaitForSeconds(1.2f);
+
+        if (sfxSource != null && wrongSFX != null)
+            sfxSource.PlayOneShot(wrongSFX);
 
         if (activeAnimator != null) activeAnimator.SetTrigger("Wrong");
         if (missionText != null) missionText.text = "none";
@@ -361,7 +395,6 @@ public class NPCManager : MonoBehaviour
 
         isChecking = false;
 
-        // 交給 NPCArriveRoutine 判斷要換下一位，還是顯示結尾畫面
         StartCoroutine(NPCArriveRoutine());
     }
 
@@ -375,11 +408,9 @@ public class NPCManager : MonoBehaviour
 
         Vector3 moveDir = toTarget.normalized;
 
-        // 從腰部高度往前射一條雷射，偵測1.0公尺內有沒有牆壁或柱子
         Vector3 rayOrigin = currentPos + Vector3.up * 0.6f;
         if (Physics.Raycast(rayOrigin, moveDir, 1.0f))
         {
-            // 如果正前方有障礙物，試著往右邊繞
             Vector3 rightDir = Vector3.Cross(Vector3.up, moveDir).normalized;
             if (!Physics.Raycast(rayOrigin, rightDir, 1.0f))
             {
@@ -387,12 +418,10 @@ public class NPCManager : MonoBehaviour
             }
             else
             {
-                // 右邊也被擋住的話，就往左邊繞
                 moveDir = (moveDir - rightDir * 1.5f).normalized;
             }
         }
 
-        // 轉向移動方向並前進（維持原本的Y軸高度）
         if (moveDir != Vector3.zero)
         {
             Quaternion targetRot = Quaternion.LookRotation(moveDir);
