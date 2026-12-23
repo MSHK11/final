@@ -21,8 +21,9 @@ public class NPCEntry
 public class NPCManager : MonoBehaviour
 {
     [Header("開始與結束介面")]
-    public GameObject startMenuCanvas;   // 拖入 StartMenuCanvas
-    public GameObject exitButtonObj;     // 拖入結尾的 Exit 按鈕（結尾時才打開）
+    public GameObject startMenuCanvas;
+    public TextMeshProUGUI startGoalText; // 新增：拖入 StartMenuCanvas 底下的 GoalText
+    public GameObject exitButtonObj;
 
     [Header("開場與結尾畫面設定")]
     public GameObject centerNoticePanel;
@@ -89,6 +90,10 @@ public class NPCManager : MonoBehaviour
         {
             totalCustomers = 5;
         }
+
+        // 自動更新 StartMenuCanvas 底下的開頭目標文字
+        if (startGoalText != null)
+            startGoalText.text = $"Today's Mission:\nServe {totalCustomers} customers!";
 
         // 先隱藏對話框、提示框與 Exit 按鈕，只顯示開始介面等玩家按 Start Game
         if (dialoguePanel != null) dialoguePanel.SetActive(false);
